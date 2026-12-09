@@ -1,0 +1,4727 @@
+{
+  "chromium": "Chrome/156.0.8078.129",
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+  "origin": "http://127.0.0.1:35045",
+  "measuredAt": "2026-12-09T02:02:25.613Z",
+  "cases": {
+    "narrow": {
+      "progressive": {
+        "phase": "reading",
+        "rendered": 1,
+        "sealed": false,
+        "collectedDisabled": true
+      },
+      "saved": {
+        "version": 1,
+        "run": "5316641e-88bd-4bf8-86ec-6eb59798dadf",
+        "edition": {
+          "id": "tidal",
+          "title": "Tidal crossing",
+          "date": "2026-12-08"
+        },
+        "profile": "narrow",
+        "clocks": {
+          "browser": "Milliseconds from browser dispatch setup",
+          "intersectionOrigin": 368.69999998807907,
+          "sender": "Milliseconds from server beginning its write loop"
+        },
+        "browser": {
+          "elapsed": 1730.4000000357628,
+          "outcome": {
+            "state": "sealed",
+            "reason": "All transmitted columns accounted for",
+            "frames": 6,
+            "committedBytes": 3480,
+            "trailingBytes": 0
+          },
+          "bytes": 3480,
+          "header": {
+            "status": 200,
+            "at": 9.600000023841858
+          },
+          "resource": {
+            "name": "http://127.0.0.1:35045/api/stream/5316641e-88bd-4bf8-86ec-6eb59798dadf",
+            "initiator": "fetch",
+            "protocol": "http/1.1",
+            "start": 3.900000035762787,
+            "request": 4.5,
+            "responseStart": 5.400000035762787,
+            "responseEnd": 1729.2000000476837,
+            "duration": 1725.300000011921,
+            "encoded": 3480,
+            "decoded": 3480,
+            "transferred": 3780,
+            "status": 200
+          },
+          "reads": [
+            {
+              "index": 0,
+              "start": 0,
+              "end": 47,
+              "at": 10.2
+            },
+            {
+              "index": 1,
+              "start": 47,
+              "end": 94,
+              "at": 24.2
+            },
+            {
+              "index": 2,
+              "start": 94,
+              "end": 141,
+              "at": 41.9
+            },
+            {
+              "index": 3,
+              "start": 141,
+              "end": 188,
+              "at": 59.6
+            },
+            {
+              "index": 4,
+              "start": 188,
+              "end": 235,
+              "at": 77
+            },
+            {
+              "index": 5,
+              "start": 235,
+              "end": 250,
+              "at": 93.9
+            },
+            {
+              "index": 6,
+              "start": 250,
+              "end": 297,
+              "at": 188.4
+            },
+            {
+              "index": 7,
+              "start": 297,
+              "end": 344,
+              "at": 206.1
+            },
+            {
+              "index": 8,
+              "start": 344,
+              "end": 391,
+              "at": 223.9
+            },
+            {
+              "index": 9,
+              "start": 391,
+              "end": 438,
+              "at": 241.3
+            },
+            {
+              "index": 10,
+              "start": 438,
+              "end": 485,
+              "at": 258.6
+            },
+            {
+              "index": 11,
+              "start": 485,
+              "end": 532,
+              "at": 276
+            },
+            {
+              "index": 12,
+              "start": 532,
+              "end": 579,
+              "at": 294.3
+            },
+            {
+              "index": 13,
+              "start": 579,
+              "end": 626,
+              "at": 311.9
+            },
+            {
+              "index": 14,
+              "start": 626,
+              "end": 673,
+              "at": 328.3
+            },
+            {
+              "index": 15,
+              "start": 673,
+              "end": 720,
+              "at": 345.5
+            },
+            {
+              "index": 16,
+              "start": 720,
+              "end": 767,
+              "at": 363.1
+            },
+            {
+              "index": 17,
+              "start": 767,
+              "end": 814,
+              "at": 380.3
+            },
+            {
+              "index": 18,
+              "start": 814,
+              "end": 861,
+              "at": 397.8
+            },
+            {
+              "index": 19,
+              "start": 861,
+              "end": 908,
+              "at": 415.2
+            },
+            {
+              "index": 20,
+              "start": 908,
+              "end": 955,
+              "at": 432.6
+            },
+            {
+              "index": 21,
+              "start": 955,
+              "end": 1002,
+              "at": 449.9
+            },
+            {
+              "index": 22,
+              "start": 1002,
+              "end": 1049,
+              "at": 466.5
+            },
+            {
+              "index": 23,
+              "start": 1049,
+              "end": 1096,
+              "at": 483.8
+            },
+            {
+              "index": 24,
+              "start": 1096,
+              "end": 1143,
+              "at": 502.3
+            },
+            {
+              "index": 25,
+              "start": 1143,
+              "end": 1155,
+              "at": 518.5
+            },
+            {
+              "index": 26,
+              "start": 1155,
+              "end": 1202,
+              "at": 613.6
+            },
+            {
+              "index": 27,
+              "start": 1202,
+              "end": 1249,
+              "at": 631
+            },
+            {
+              "index": 28,
+              "start": 1249,
+              "end": 1296,
+              "at": 647.5
+            },
+            {
+              "index": 29,
+              "start": 1296,
+              "end": 1343,
+              "at": 665
+            },
+            {
+              "index": 30,
+              "start": 1343,
+              "end": 1390,
+              "at": 683.3
+            },
+            {
+              "index": 31,
+              "start": 1390,
+              "end": 1437,
+              "at": 700.8
+            },
+            {
+              "index": 32,
+              "start": 1437,
+              "end": 1484,
+              "at": 717.3
+            },
+            {
+              "index": 33,
+              "start": 1484,
+              "end": 1531,
+              "at": 734.9
+            },
+            {
+              "index": 34,
+              "start": 1531,
+              "end": 1578,
+              "at": 751.6
+            },
+            {
+              "index": 35,
+              "start": 1578,
+              "end": 1625,
+              "at": 768.4
+            },
+            {
+              "index": 36,
+              "start": 1625,
+              "end": 1672,
+              "at": 785.7
+            },
+            {
+              "index": 37,
+              "start": 1672,
+              "end": 1719,
+              "at": 802.4
+            },
+            {
+              "index": 38,
+              "start": 1719,
+              "end": 1766,
+              "at": 819.9
+            },
+            {
+              "index": 39,
+              "start": 1766,
+              "end": 1813,
+              "at": 837.1
+            },
+            {
+              "index": 40,
+              "start": 1813,
+              "end": 1860,
+              "at": 853.7
+            },
+            {
+              "index": 41,
+              "start": 1860,
+              "end": 1907,
+              "at": 870.6
+            },
+            {
+              "index": 42,
+              "start": 1907,
+              "end": 1954,
+              "at": 887.8
+            },
+            {
+              "index": 43,
+              "start": 1954,
+              "end": 1973,
+              "at": 904.3
+            },
+            {
+              "index": 44,
+              "start": 1973,
+              "end": 2020,
+              "at": 1000.6
+            },
+            {
+              "index": 45,
+              "start": 2020,
+              "end": 2067,
+              "at": 1016.9
+            },
+            {
+              "index": 46,
+              "start": 2067,
+              "end": 2114,
+              "at": 1033.2
+            },
+            {
+              "index": 47,
+              "start": 2114,
+              "end": 2161,
+              "at": 1050.6
+            },
+            {
+              "index": 48,
+              "start": 2161,
+              "end": 2208,
+              "at": 1067.8
+            },
+            {
+              "index": 49,
+              "start": 2208,
+              "end": 2255,
+              "at": 1084.4
+            },
+            {
+              "index": 50,
+              "start": 2255,
+              "end": 2302,
+              "at": 1101.5
+            },
+            {
+              "index": 51,
+              "start": 2302,
+              "end": 2349,
+              "at": 1118.6
+            },
+            {
+              "index": 52,
+              "start": 2349,
+              "end": 2396,
+              "at": 1136.1
+            },
+            {
+              "index": 53,
+              "start": 2396,
+              "end": 2443,
+              "at": 1154.4
+            },
+            {
+              "index": 54,
+              "start": 2443,
+              "end": 2490,
+              "at": 1171.6
+            },
+            {
+              "index": 55,
+              "start": 2490,
+              "end": 2537,
+              "at": 1189.1
+            },
+            {
+              "index": 56,
+              "start": 2537,
+              "end": 2584,
+              "at": 1207.1
+            },
+            {
+              "index": 57,
+              "start": 2584,
+              "end": 2631,
+              "at": 1225
+            },
+            {
+              "index": 58,
+              "start": 2631,
+              "end": 2678,
+              "at": 1242.3
+            },
+            {
+              "index": 59,
+              "start": 2678,
+              "end": 2725,
+              "at": 1259.6
+            },
+            {
+              "index": 60,
+              "start": 2725,
+              "end": 2772,
+              "at": 1277.4
+            },
+            {
+              "index": 61,
+              "start": 2772,
+              "end": 2780,
+              "at": 1295.1
+            },
+            {
+              "index": 62,
+              "start": 2780,
+              "end": 2827,
+              "at": 1389.9
+            },
+            {
+              "index": 63,
+              "start": 2827,
+              "end": 2874,
+              "at": 1407
+            },
+            {
+              "index": 64,
+              "start": 2874,
+              "end": 2921,
+              "at": 1423.6
+            },
+            {
+              "index": 65,
+              "start": 2921,
+              "end": 2968,
+              "at": 1440.8
+            },
+            {
+              "index": 66,
+              "start": 2968,
+              "end": 3015,
+              "at": 1458.3
+            },
+            {
+              "index": 67,
+              "start": 3015,
+              "end": 3062,
+              "at": 1476.6
+            },
+            {
+              "index": 68,
+              "start": 3062,
+              "end": 3109,
+              "at": 1494.3
+            },
+            {
+              "index": 69,
+              "start": 3109,
+              "end": 3156,
+              "at": 1511.4
+            },
+            {
+              "index": 70,
+              "start": 3156,
+              "end": 3203,
+              "at": 1528.7
+            },
+            {
+              "index": 71,
+              "start": 3203,
+              "end": 3250,
+              "at": 1545.7
+            },
+            {
+              "index": 72,
+              "start": 3250,
+              "end": 3297,
+              "at": 1563.5
+            },
+            {
+              "index": 73,
+              "start": 3297,
+              "end": 3325,
+              "at": 1581.2
+            },
+            {
+              "index": 74,
+              "start": 3325,
+              "end": 3372,
+              "at": 1676.8
+            },
+            {
+              "index": 75,
+              "start": 3372,
+              "end": 3419,
+              "at": 1694.1
+            },
+            {
+              "index": 76,
+              "start": 3419,
+              "end": 3466,
+              "at": 1711.5
+            },
+            {
+              "index": 77,
+              "start": 3466,
+              "end": 3480,
+              "at": 1729.5
+            }
+          ],
+          "frames": [
+            {
+              "ordinal": 0,
+              "kind": "cover",
+              "column": null,
+              "start": 0,
+              "end": 250,
+              "read": 5,
+              "at": 94.4
+            },
+            {
+              "ordinal": 1,
+              "kind": "column",
+              "column": "crossing",
+              "start": 250,
+              "end": 1155,
+              "read": 25,
+              "at": 518.7
+            },
+            {
+              "ordinal": 2,
+              "kind": "column",
+              "column": "meadow",
+              "start": 1155,
+              "end": 1973,
+              "read": 43,
+              "at": 904.5
+            },
+            {
+              "ordinal": 3,
+              "kind": "column",
+              "column": "pier",
+              "start": 1973,
+              "end": 2780,
+              "read": 61,
+              "at": 1295.4
+            },
+            {
+              "ordinal": 4,
+              "kind": "column",
+              "column": "ledger",
+              "start": 2780,
+              "end": 3325,
+              "read": 73,
+              "at": 1581.4
+            },
+            {
+              "ordinal": 5,
+              "kind": "seal",
+              "column": null,
+              "start": 3325,
+              "end": 3480,
+              "read": 77,
+              "at": 1729.8
+            }
+          ],
+          "exposures": [
+            {
+              "column": "crossing",
+              "visible": true,
+              "at": 526.1,
+              "ratio": 0.4793395698070526,
+              "width": 616.71875,
+              "height": 170.5625,
+              "sampledAt": 894.3000000119209
+            },
+            {
+              "column": "meadow",
+              "visible": true,
+              "at": 1753.5,
+              "ratio": 1,
+              "width": 616.71875,
+              "height": 331.03125,
+              "sampledAt": 2121.900000035763
+            },
+            {
+              "column": "pier",
+              "visible": true,
+              "at": 1753.5,
+              "ratio": 0.035353537648916245,
+              "width": 616.71875,
+              "height": 11.703125,
+              "sampledAt": 2121.900000035763
+            }
+          ],
+          "visits": [
+            {
+              "edition": "tidal",
+              "column": "crossing",
+              "tier": "full",
+              "at": 568
+            },
+            {
+              "edition": "tidal",
+              "column": "meadow",
+              "tier": "full",
+              "at": 1801.4
+            },
+            {
+              "edition": "tidal",
+              "column": null,
+              "tier": "volume",
+              "at": 1839.9
+            }
+          ],
+          "milestones": [
+            {
+              "id": "crossing",
+              "title": "Crossing log",
+              "required": true,
+              "start": 250,
+              "end": 1155,
+              "firstRead": 6,
+              "lastRead": 25,
+              "arrived": 518.7000000476837,
+              "seen": 526.1000000238419,
+              "visits": 1,
+              "firstVisit": 568,
+              "lastTier": "full",
+              "presentationLag": 7.399999976158142
+            },
+            {
+              "id": "meadow",
+              "title": "Salt meadow",
+              "required": true,
+              "start": 1155,
+              "end": 1973,
+              "firstRead": 26,
+              "lastRead": 43,
+              "arrived": 904.5,
+              "seen": 1753.5,
+              "visits": 1,
+              "firstVisit": 1801.4000000357628,
+              "lastTier": "full",
+              "presentationLag": 849
+            },
+            {
+              "id": "pier",
+              "title": "Pier notebook",
+              "required": true,
+              "start": 1973,
+              "end": 2780,
+              "firstRead": 44,
+              "lastRead": 61,
+              "arrived": 1295.4000000357628,
+              "seen": 1753.5,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": 458.0999999642372
+            },
+            {
+              "id": "ledger",
+              "title": "Pocket ledger",
+              "required": false,
+              "start": 2780,
+              "end": 3325,
+              "firstRead": 62,
+              "lastRead": 73,
+              "arrived": 1581.4000000357628,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            }
+          ],
+          "timing": {
+            "byteCount": 3480,
+            "readCount": 78,
+            "frameCount": 6,
+            "columnCount": 4,
+            "completeBytes": 3480,
+            "pendingBytes": 0,
+            "firstByte": 10.200000047683716,
+            "lastByte": 1729.5,
+            "firstColumn": 518.7000000476837,
+            "lastColumn": 1581.4000000357628,
+            "range": 1719.2999999523163,
+            "throughput": 1996.7428605218474,
+            "silence": {
+              "duration": 96.30000001192093,
+              "from": 904.3000000119209,
+              "to": 1000.6000000238419,
+              "byte": 1973,
+              "read": 44
+            },
+            "firstSeen": 526.1000000238419,
+            "firstSeenColumn": "crossing",
+            "waitingForBody": 0.9000000357627869,
+            "networkBody": 1723.800000011921
+          }
+        },
+        "sender": {
+          "id": "5316641e-88bd-4bf8-86ec-6eb59798dadf",
+          "state": "finished",
+          "reason": null,
+          "writtenBytes": 3480,
+          "expectedBytes": 3480,
+          "elapsed": 1724.3317120000002,
+          "blockedWrites": 0,
+          "writes": [
+            {
+              "index": 0,
+              "part": "cover",
+              "kind": "cover",
+              "start": 0,
+              "end": 47,
+              "scheduled": 0,
+              "at": 0.563,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 1,
+              "part": "cover",
+              "kind": "cover",
+              "start": 47,
+              "end": 94,
+              "scheduled": 17,
+              "at": 18.515,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 2,
+              "part": "cover",
+              "kind": "cover",
+              "start": 94,
+              "end": 141,
+              "scheduled": 34,
+              "at": 36.22,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 3,
+              "part": "cover",
+              "kind": "cover",
+              "start": 141,
+              "end": 188,
+              "scheduled": 51,
+              "at": 53.72,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 4,
+              "part": "cover",
+              "kind": "cover",
+              "start": 188,
+              "end": 235,
+              "scheduled": 68,
+              "at": 71.261,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 5,
+              "part": "cover",
+              "kind": "cover",
+              "start": 235,
+              "end": 250,
+              "scheduled": 85,
+              "at": 88.112,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 6,
+              "part": "crossing",
+              "kind": "column",
+              "start": 250,
+              "end": 297,
+              "scheduled": 180,
+              "at": 182.74,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 7,
+              "part": "crossing",
+              "kind": "column",
+              "start": 297,
+              "end": 344,
+              "scheduled": 197,
+              "at": 200.405,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 8,
+              "part": "crossing",
+              "kind": "column",
+              "start": 344,
+              "end": 391,
+              "scheduled": 214,
+              "at": 218.318,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 9,
+              "part": "crossing",
+              "kind": "column",
+              "start": 391,
+              "end": 438,
+              "scheduled": 231,
+              "at": 235.631,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 10,
+              "part": "crossing",
+              "kind": "column",
+              "start": 438,
+              "end": 485,
+              "scheduled": 248,
+              "at": 252.978,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 11,
+              "part": "crossing",
+              "kind": "column",
+              "start": 485,
+              "end": 532,
+              "scheduled": 265,
+              "at": 270.452,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 12,
+              "part": "crossing",
+              "kind": "column",
+              "start": 532,
+              "end": 579,
+              "scheduled": 282,
+              "at": 288.693,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 13,
+              "part": "crossing",
+              "kind": "column",
+              "start": 579,
+              "end": 626,
+              "scheduled": 299,
+              "at": 306.268,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 14,
+              "part": "crossing",
+              "kind": "column",
+              "start": 626,
+              "end": 673,
+              "scheduled": 316,
+              "at": 322.764,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 15,
+              "part": "crossing",
+              "kind": "column",
+              "start": 673,
+              "end": 720,
+              "scheduled": 333,
+              "at": 339.828,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 16,
+              "part": "crossing",
+              "kind": "column",
+              "start": 720,
+              "end": 767,
+              "scheduled": 350,
+              "at": 357.379,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 17,
+              "part": "crossing",
+              "kind": "column",
+              "start": 767,
+              "end": 814,
+              "scheduled": 367,
+              "at": 374.51,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 18,
+              "part": "crossing",
+              "kind": "column",
+              "start": 814,
+              "end": 861,
+              "scheduled": 384,
+              "at": 392.066,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 19,
+              "part": "crossing",
+              "kind": "column",
+              "start": 861,
+              "end": 908,
+              "scheduled": 401,
+              "at": 409.509,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 20,
+              "part": "crossing",
+              "kind": "column",
+              "start": 908,
+              "end": 955,
+              "scheduled": 418,
+              "at": 426.995,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 21,
+              "part": "crossing",
+              "kind": "column",
+              "start": 955,
+              "end": 1002,
+              "scheduled": 435,
+              "at": 444.199,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 22,
+              "part": "crossing",
+              "kind": "column",
+              "start": 1002,
+              "end": 1049,
+              "scheduled": 452,
+              "at": 460.907,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 23,
+              "part": "crossing",
+              "kind": "column",
+              "start": 1049,
+              "end": 1096,
+              "scheduled": 469,
+              "at": 478.205,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 24,
+              "part": "crossing",
+              "kind": "column",
+              "start": 1096,
+              "end": 1143,
+              "scheduled": 486,
+              "at": 495.752,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 25,
+              "part": "crossing",
+              "kind": "column",
+              "start": 1143,
+              "end": 1155,
+              "scheduled": 503,
+              "at": 512.817,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 26,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1155,
+              "end": 1202,
+              "scheduled": 598,
+              "at": 607.764,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 27,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1202,
+              "end": 1249,
+              "scheduled": 615,
+              "at": 625.312,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 28,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1249,
+              "end": 1296,
+              "scheduled": 632,
+              "at": 641.856,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 29,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1296,
+              "end": 1343,
+              "scheduled": 649,
+              "at": 659.442,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 30,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1343,
+              "end": 1390,
+              "scheduled": 666,
+              "at": 677.557,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 31,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1390,
+              "end": 1437,
+              "scheduled": 683,
+              "at": 695.072,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 32,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1437,
+              "end": 1484,
+              "scheduled": 700,
+              "at": 711.662,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 33,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1484,
+              "end": 1531,
+              "scheduled": 717,
+              "at": 729.098,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 34,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1531,
+              "end": 1578,
+              "scheduled": 734,
+              "at": 745.807,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 35,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1578,
+              "end": 1625,
+              "scheduled": 751,
+              "at": 762.736,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 36,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1625,
+              "end": 1672,
+              "scheduled": 768,
+              "at": 780.006,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 37,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1672,
+              "end": 1719,
+              "scheduled": 785,
+              "at": 796.697,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 38,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1719,
+              "end": 1766,
+              "scheduled": 802,
+              "at": 814.285,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 39,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1766,
+              "end": 1813,
+              "scheduled": 819,
+              "at": 831.404,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 40,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1813,
+              "end": 1860,
+              "scheduled": 836,
+              "at": 848.01,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 41,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1860,
+              "end": 1907,
+              "scheduled": 853,
+              "at": 864.914,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 42,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1907,
+              "end": 1954,
+              "scheduled": 870,
+              "at": 882.214,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 43,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1954,
+              "end": 1973,
+              "scheduled": 887,
+              "at": 898.651,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 44,
+              "part": "pier",
+              "kind": "column",
+              "start": 1973,
+              "end": 2020,
+              "scheduled": 982,
+              "at": 994.092,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 45,
+              "part": "pier",
+              "kind": "column",
+              "start": 2020,
+              "end": 2067,
+              "scheduled": 999,
+              "at": 1011.292,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 46,
+              "part": "pier",
+              "kind": "column",
+              "start": 2067,
+              "end": 2114,
+              "scheduled": 1016,
+              "at": 1027.738,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 47,
+              "part": "pier",
+              "kind": "column",
+              "start": 2114,
+              "end": 2161,
+              "scheduled": 1033,
+              "at": 1044.909,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 48,
+              "part": "pier",
+              "kind": "column",
+              "start": 2161,
+              "end": 2208,
+              "scheduled": 1050,
+              "at": 1062.064,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 49,
+              "part": "pier",
+              "kind": "column",
+              "start": 2208,
+              "end": 2255,
+              "scheduled": 1067,
+              "at": 1078.853,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 50,
+              "part": "pier",
+              "kind": "column",
+              "start": 2255,
+              "end": 2302,
+              "scheduled": 1084,
+              "at": 1095.92,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 51,
+              "part": "pier",
+              "kind": "column",
+              "start": 2302,
+              "end": 2349,
+              "scheduled": 1101,
+              "at": 1112.997,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 52,
+              "part": "pier",
+              "kind": "column",
+              "start": 2349,
+              "end": 2396,
+              "scheduled": 1118,
+              "at": 1130.436,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 53,
+              "part": "pier",
+              "kind": "column",
+              "start": 2396,
+              "end": 2443,
+              "scheduled": 1135,
+              "at": 1148.599,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 54,
+              "part": "pier",
+              "kind": "column",
+              "start": 2443,
+              "end": 2490,
+              "scheduled": 1152,
+              "at": 1165.879,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 55,
+              "part": "pier",
+              "kind": "column",
+              "start": 2490,
+              "end": 2537,
+              "scheduled": 1169,
+              "at": 1183.506,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 56,
+              "part": "pier",
+              "kind": "column",
+              "start": 2537,
+              "end": 2584,
+              "scheduled": 1186,
+              "at": 1201.518,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 57,
+              "part": "pier",
+              "kind": "column",
+              "start": 2584,
+              "end": 2631,
+              "scheduled": 1203,
+              "at": 1219.454,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 58,
+              "part": "pier",
+              "kind": "column",
+              "start": 2631,
+              "end": 2678,
+              "scheduled": 1220,
+              "at": 1236.755,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 59,
+              "part": "pier",
+              "kind": "column",
+              "start": 2678,
+              "end": 2725,
+              "scheduled": 1237,
+              "at": 1253.939,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 60,
+              "part": "pier",
+              "kind": "column",
+              "start": 2725,
+              "end": 2772,
+              "scheduled": 1254,
+              "at": 1271.569,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 61,
+              "part": "pier",
+              "kind": "column",
+              "start": 2772,
+              "end": 2780,
+              "scheduled": 1271,
+              "at": 1289.193,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 62,
+              "part": "ledger",
+              "kind": "column",
+              "start": 2780,
+              "end": 2827,
+              "scheduled": 1366,
+              "at": 1384.174,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 63,
+              "part": "ledger",
+              "kind": "column",
+              "start": 2827,
+              "end": 2874,
+              "scheduled": 1383,
+              "at": 1401.317,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 64,
+              "part": "ledger",
+              "kind": "column",
+              "start": 2874,
+              "end": 2921,
+              "scheduled": 1400,
+              "at": 1417.996,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 65,
+              "part": "ledger",
+              "kind": "column",
+              "start": 2921,
+              "end": 2968,
+              "scheduled": 1417,
+              "at": 1435.149,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 66,
+              "part": "ledger",
+              "kind": "column",
+              "start": 2968,
+              "end": 3015,
+              "scheduled": 1434,
+              "at": 1452.506,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 67,
+              "part": "ledger",
+              "kind": "column",
+              "start": 3015,
+              "end": 3062,
+              "scheduled": 1451,
+              "at": 1470.82,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 68,
+              "part": "ledger",
+              "kind": "column",
+              "start": 3062,
+              "end": 3109,
+              "scheduled": 1468,
+              "at": 1488.583,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 69,
+              "part": "ledger",
+              "kind": "column",
+              "start": 3109,
+              "end": 3156,
+              "scheduled": 1485,
+              "at": 1505.881,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 70,
+              "part": "ledger",
+              "kind": "column",
+              "start": 3156,
+              "end": 3203,
+              "scheduled": 1502,
+              "at": 1523.016,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 71,
+              "part": "ledger",
+              "kind": "column",
+              "start": 3203,
+              "end": 3250,
+              "scheduled": 1519,
+              "at": 1540.006,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 72,
+              "part": "ledger",
+              "kind": "column",
+              "start": 3250,
+              "end": 3297,
+              "scheduled": 1536,
+              "at": 1557.629,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 73,
+              "part": "ledger",
+              "kind": "column",
+              "start": 3297,
+              "end": 3325,
+              "scheduled": 1553,
+              "at": 1575.586,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 74,
+              "part": "seal",
+              "kind": "seal",
+              "start": 3325,
+              "end": 3372,
+              "scheduled": 1648,
+              "at": 1671.072,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 75,
+              "part": "seal",
+              "kind": "seal",
+              "start": 3372,
+              "end": 3419,
+              "scheduled": 1665,
+              "at": 1688.486,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 76,
+              "part": "seal",
+              "kind": "seal",
+              "start": 3419,
+              "end": 3466,
+              "scheduled": 1682,
+              "at": 1705.818,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 77,
+              "part": "seal",
+              "kind": "seal",
+              "start": 3466,
+              "end": 3480,
+              "scheduled": 1699,
+              "at": 1723.608,
+              "final": true,
+              "backedUp": false
+            }
+          ]
+        },
+        "coverage": [
+          {
+            "read": 0,
+            "start": 0,
+            "end": 47,
+            "at": 10.200000047683716,
+            "pieces": [
+              {
+                "write": 0,
+                "part": "cover",
+                "start": 0,
+                "end": 47
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 1,
+            "start": 47,
+            "end": 94,
+            "at": 24.200000047683716,
+            "pieces": [
+              {
+                "write": 1,
+                "part": "cover",
+                "start": 47,
+                "end": 94
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 2,
+            "start": 94,
+            "end": 141,
+            "at": 41.90000003576279,
+            "pieces": [
+              {
+                "write": 2,
+                "part": "cover",
+                "start": 94,
+                "end": 141
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 3,
+            "start": 141,
+            "end": 188,
+            "at": 59.60000002384186,
+            "pieces": [
+              {
+                "write": 3,
+                "part": "cover",
+                "start": 141,
+                "end": 188
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 4,
+            "start": 188,
+            "end": 235,
+            "at": 77,
+            "pieces": [
+              {
+                "write": 4,
+                "part": "cover",
+                "start": 188,
+                "end": 235
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 5,
+            "start": 235,
+            "end": 250,
+            "at": 93.90000003576279,
+            "pieces": [
+              {
+                "write": 5,
+                "part": "cover",
+                "start": 235,
+                "end": 250
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 6,
+            "start": 250,
+            "end": 297,
+            "at": 188.4000000357628,
+            "pieces": [
+              {
+                "write": 6,
+                "part": "crossing",
+                "start": 250,
+                "end": 297
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 7,
+            "start": 297,
+            "end": 344,
+            "at": 206.10000002384186,
+            "pieces": [
+              {
+                "write": 7,
+                "part": "crossing",
+                "start": 297,
+                "end": 344
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 8,
+            "start": 344,
+            "end": 391,
+            "at": 223.9000000357628,
+            "pieces": [
+              {
+                "write": 8,
+                "part": "crossing",
+                "start": 344,
+                "end": 391
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 9,
+            "start": 391,
+            "end": 438,
+            "at": 241.30000001192093,
+            "pieces": [
+              {
+                "write": 9,
+                "part": "crossing",
+                "start": 391,
+                "end": 438
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 10,
+            "start": 438,
+            "end": 485,
+            "at": 258.60000002384186,
+            "pieces": [
+              {
+                "write": 10,
+                "part": "crossing",
+                "start": 438,
+                "end": 485
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 11,
+            "start": 485,
+            "end": 532,
+            "at": 276,
+            "pieces": [
+              {
+                "write": 11,
+                "part": "crossing",
+                "start": 485,
+                "end": 532
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 12,
+            "start": 532,
+            "end": 579,
+            "at": 294.30000001192093,
+            "pieces": [
+              {
+                "write": 12,
+                "part": "crossing",
+                "start": 532,
+                "end": 579
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 13,
+            "start": 579,
+            "end": 626,
+            "at": 311.9000000357628,
+            "pieces": [
+              {
+                "write": 13,
+                "part": "crossing",
+                "start": 579,
+                "end": 626
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 14,
+            "start": 626,
+            "end": 673,
+            "at": 328.30000001192093,
+            "pieces": [
+              {
+                "write": 14,
+                "part": "crossing",
+                "start": 626,
+                "end": 673
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 15,
+            "start": 673,
+            "end": 720,
+            "at": 345.5,
+            "pieces": [
+              {
+                "write": 15,
+                "part": "crossing",
+                "start": 673,
+                "end": 720
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 16,
+            "start": 720,
+            "end": 767,
+            "at": 363.10000002384186,
+            "pieces": [
+              {
+                "write": 16,
+                "part": "crossing",
+                "start": 720,
+                "end": 767
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 17,
+            "start": 767,
+            "end": 814,
+            "at": 380.30000001192093,
+            "pieces": [
+              {
+                "write": 17,
+                "part": "crossing",
+                "start": 767,
+                "end": 814
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 18,
+            "start": 814,
+            "end": 861,
+            "at": 397.80000001192093,
+            "pieces": [
+              {
+                "write": 18,
+                "part": "crossing",
+                "start": 814,
+                "end": 861
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 19,
+            "start": 861,
+            "end": 908,
+            "at": 415.2000000476837,
+            "pieces": [
+              {
+                "write": 19,
+                "part": "crossing",
+                "start": 861,
+                "end": 908
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 20,
+            "start": 908,
+            "end": 955,
+            "at": 432.60000002384186,
+            "pieces": [
+              {
+                "write": 20,
+                "part": "crossing",
+                "start": 908,
+                "end": 955
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 21,
+            "start": 955,
+            "end": 1002,
+            "at": 449.9000000357628,
+            "pieces": [
+              {
+                "write": 21,
+                "part": "crossing",
+                "start": 955,
+                "end": 1002
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 22,
+            "start": 1002,
+            "end": 1049,
+            "at": 466.5,
+            "pieces": [
+              {
+                "write": 22,
+                "part": "crossing",
+                "start": 1002,
+                "end": 1049
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 23,
+            "start": 1049,
+            "end": 1096,
+            "at": 483.80000001192093,
+            "pieces": [
+              {
+                "write": 23,
+                "part": "crossing",
+                "start": 1049,
+                "end": 1096
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 24,
+            "start": 1096,
+            "end": 1143,
+            "at": 502.30000001192093,
+            "pieces": [
+              {
+                "write": 24,
+                "part": "crossing",
+                "start": 1096,
+                "end": 1143
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 25,
+            "start": 1143,
+            "end": 1155,
+            "at": 518.5,
+            "pieces": [
+              {
+                "write": 25,
+                "part": "crossing",
+                "start": 1143,
+                "end": 1155
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 26,
+            "start": 1155,
+            "end": 1202,
+            "at": 613.6000000238419,
+            "pieces": [
+              {
+                "write": 26,
+                "part": "meadow",
+                "start": 1155,
+                "end": 1202
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 27,
+            "start": 1202,
+            "end": 1249,
+            "at": 631,
+            "pieces": [
+              {
+                "write": 27,
+                "part": "meadow",
+                "start": 1202,
+                "end": 1249
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 28,
+            "start": 1249,
+            "end": 1296,
+            "at": 647.5,
+            "pieces": [
+              {
+                "write": 28,
+                "part": "meadow",
+                "start": 1249,
+                "end": 1296
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 29,
+            "start": 1296,
+            "end": 1343,
+            "at": 665,
+            "pieces": [
+              {
+                "write": 29,
+                "part": "meadow",
+                "start": 1296,
+                "end": 1343
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 30,
+            "start": 1343,
+            "end": 1390,
+            "at": 683.3000000119209,
+            "pieces": [
+              {
+                "write": 30,
+                "part": "meadow",
+                "start": 1343,
+                "end": 1390
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 31,
+            "start": 1390,
+            "end": 1437,
+            "at": 700.8000000119209,
+            "pieces": [
+              {
+                "write": 31,
+                "part": "meadow",
+                "start": 1390,
+                "end": 1437
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 32,
+            "start": 1437,
+            "end": 1484,
+            "at": 717.3000000119209,
+            "pieces": [
+              {
+                "write": 32,
+                "part": "meadow",
+                "start": 1437,
+                "end": 1484
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 33,
+            "start": 1484,
+            "end": 1531,
+            "at": 734.9000000357628,
+            "pieces": [
+              {
+                "write": 33,
+                "part": "meadow",
+                "start": 1484,
+                "end": 1531
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 34,
+            "start": 1531,
+            "end": 1578,
+            "at": 751.6000000238419,
+            "pieces": [
+              {
+                "write": 34,
+                "part": "meadow",
+                "start": 1531,
+                "end": 1578
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 35,
+            "start": 1578,
+            "end": 1625,
+            "at": 768.4000000357628,
+            "pieces": [
+              {
+                "write": 35,
+                "part": "meadow",
+                "start": 1578,
+                "end": 1625
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 36,
+            "start": 1625,
+            "end": 1672,
+            "at": 785.7000000476837,
+            "pieces": [
+              {
+                "write": 36,
+                "part": "meadow",
+                "start": 1625,
+                "end": 1672
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 37,
+            "start": 1672,
+            "end": 1719,
+            "at": 802.4000000357628,
+            "pieces": [
+              {
+                "write": 37,
+                "part": "meadow",
+                "start": 1672,
+                "end": 1719
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 38,
+            "start": 1719,
+            "end": 1766,
+            "at": 819.9000000357628,
+            "pieces": [
+              {
+                "write": 38,
+                "part": "meadow",
+                "start": 1719,
+                "end": 1766
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 39,
+            "start": 1766,
+            "end": 1813,
+            "at": 837.1000000238419,
+            "pieces": [
+              {
+                "write": 39,
+                "part": "meadow",
+                "start": 1766,
+                "end": 1813
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 40,
+            "start": 1813,
+            "end": 1860,
+            "at": 853.7000000476837,
+            "pieces": [
+              {
+                "write": 40,
+                "part": "meadow",
+                "start": 1813,
+                "end": 1860
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 41,
+            "start": 1860,
+            "end": 1907,
+            "at": 870.6000000238419,
+            "pieces": [
+              {
+                "write": 41,
+                "part": "meadow",
+                "start": 1860,
+                "end": 1907
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 42,
+            "start": 1907,
+            "end": 1954,
+            "at": 887.8000000119209,
+            "pieces": [
+              {
+                "write": 42,
+                "part": "meadow",
+                "start": 1907,
+                "end": 1954
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 43,
+            "start": 1954,
+            "end": 1973,
+            "at": 904.3000000119209,
+            "pieces": [
+              {
+                "write": 43,
+                "part": "meadow",
+                "start": 1954,
+                "end": 1973
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 44,
+            "start": 1973,
+            "end": 2020,
+            "at": 1000.6000000238419,
+            "pieces": [
+              {
+                "write": 44,
+                "part": "pier",
+                "start": 1973,
+                "end": 2020
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 45,
+            "start": 2020,
+            "end": 2067,
+            "at": 1016.9000000357628,
+            "pieces": [
+              {
+                "write": 45,
+                "part": "pier",
+                "start": 2020,
+                "end": 2067
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 46,
+            "start": 2067,
+            "end": 2114,
+            "at": 1033.2000000476837,
+            "pieces": [
+              {
+                "write": 46,
+                "part": "pier",
+                "start": 2067,
+                "end": 2114
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 47,
+            "start": 2114,
+            "end": 2161,
+            "at": 1050.6000000238419,
+            "pieces": [
+              {
+                "write": 47,
+                "part": "pier",
+                "start": 2114,
+                "end": 2161
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 48,
+            "start": 2161,
+            "end": 2208,
+            "at": 1067.800000011921,
+            "pieces": [
+              {
+                "write": 48,
+                "part": "pier",
+                "start": 2161,
+                "end": 2208
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 49,
+            "start": 2208,
+            "end": 2255,
+            "at": 1084.4000000357628,
+            "pieces": [
+              {
+                "write": 49,
+                "part": "pier",
+                "start": 2208,
+                "end": 2255
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 50,
+            "start": 2255,
+            "end": 2302,
+            "at": 1101.5,
+            "pieces": [
+              {
+                "write": 50,
+                "part": "pier",
+                "start": 2255,
+                "end": 2302
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 51,
+            "start": 2302,
+            "end": 2349,
+            "at": 1118.6000000238419,
+            "pieces": [
+              {
+                "write": 51,
+                "part": "pier",
+                "start": 2302,
+                "end": 2349
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 52,
+            "start": 2349,
+            "end": 2396,
+            "at": 1136.1000000238419,
+            "pieces": [
+              {
+                "write": 52,
+                "part": "pier",
+                "start": 2349,
+                "end": 2396
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 53,
+            "start": 2396,
+            "end": 2443,
+            "at": 1154.4000000357628,
+            "pieces": [
+              {
+                "write": 53,
+                "part": "pier",
+                "start": 2396,
+                "end": 2443
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 54,
+            "start": 2443,
+            "end": 2490,
+            "at": 1171.6000000238419,
+            "pieces": [
+              {
+                "write": 54,
+                "part": "pier",
+                "start": 2443,
+                "end": 2490
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 55,
+            "start": 2490,
+            "end": 2537,
+            "at": 1189.1000000238419,
+            "pieces": [
+              {
+                "write": 55,
+                "part": "pier",
+                "start": 2490,
+                "end": 2537
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 56,
+            "start": 2537,
+            "end": 2584,
+            "at": 1207.1000000238419,
+            "pieces": [
+              {
+                "write": 56,
+                "part": "pier",
+                "start": 2537,
+                "end": 2584
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 57,
+            "start": 2584,
+            "end": 2631,
+            "at": 1225,
+            "pieces": [
+              {
+                "write": 57,
+                "part": "pier",
+                "start": 2584,
+                "end": 2631
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 58,
+            "start": 2631,
+            "end": 2678,
+            "at": 1242.300000011921,
+            "pieces": [
+              {
+                "write": 58,
+                "part": "pier",
+                "start": 2631,
+                "end": 2678
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 59,
+            "start": 2678,
+            "end": 2725,
+            "at": 1259.6000000238419,
+            "pieces": [
+              {
+                "write": 59,
+                "part": "pier",
+                "start": 2678,
+                "end": 2725
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 60,
+            "start": 2725,
+            "end": 2772,
+            "at": 1277.4000000357628,
+            "pieces": [
+              {
+                "write": 60,
+                "part": "pier",
+                "start": 2725,
+                "end": 2772
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 61,
+            "start": 2772,
+            "end": 2780,
+            "at": 1295.1000000238419,
+            "pieces": [
+              {
+                "write": 61,
+                "part": "pier",
+                "start": 2772,
+                "end": 2780
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 62,
+            "start": 2780,
+            "end": 2827,
+            "at": 1389.9000000357628,
+            "pieces": [
+              {
+                "write": 62,
+                "part": "ledger",
+                "start": 2780,
+                "end": 2827
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 63,
+            "start": 2827,
+            "end": 2874,
+            "at": 1407,
+            "pieces": [
+              {
+                "write": 63,
+                "part": "ledger",
+                "start": 2827,
+                "end": 2874
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 64,
+            "start": 2874,
+            "end": 2921,
+            "at": 1423.6000000238419,
+            "pieces": [
+              {
+                "write": 64,
+                "part": "ledger",
+                "start": 2874,
+                "end": 2921
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 65,
+            "start": 2921,
+            "end": 2968,
+            "at": 1440.800000011921,
+            "pieces": [
+              {
+                "write": 65,
+                "part": "ledger",
+                "start": 2921,
+                "end": 2968
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 66,
+            "start": 2968,
+            "end": 3015,
+            "at": 1458.300000011921,
+            "pieces": [
+              {
+                "write": 66,
+                "part": "ledger",
+                "start": 2968,
+                "end": 3015
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 67,
+            "start": 3015,
+            "end": 3062,
+            "at": 1476.6000000238419,
+            "pieces": [
+              {
+                "write": 67,
+                "part": "ledger",
+                "start": 3015,
+                "end": 3062
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 68,
+            "start": 3062,
+            "end": 3109,
+            "at": 1494.300000011921,
+            "pieces": [
+              {
+                "write": 68,
+                "part": "ledger",
+                "start": 3062,
+                "end": 3109
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 69,
+            "start": 3109,
+            "end": 3156,
+            "at": 1511.4000000357628,
+            "pieces": [
+              {
+                "write": 69,
+                "part": "ledger",
+                "start": 3109,
+                "end": 3156
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 70,
+            "start": 3156,
+            "end": 3203,
+            "at": 1528.7000000476837,
+            "pieces": [
+              {
+                "write": 70,
+                "part": "ledger",
+                "start": 3156,
+                "end": 3203
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 71,
+            "start": 3203,
+            "end": 3250,
+            "at": 1545.7000000476837,
+            "pieces": [
+              {
+                "write": 71,
+                "part": "ledger",
+                "start": 3203,
+                "end": 3250
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 72,
+            "start": 3250,
+            "end": 3297,
+            "at": 1563.5,
+            "pieces": [
+              {
+                "write": 72,
+                "part": "ledger",
+                "start": 3250,
+                "end": 3297
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 73,
+            "start": 3297,
+            "end": 3325,
+            "at": 1581.2000000476837,
+            "pieces": [
+              {
+                "write": 73,
+                "part": "ledger",
+                "start": 3297,
+                "end": 3325
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 74,
+            "start": 3325,
+            "end": 3372,
+            "at": 1676.800000011921,
+            "pieces": [
+              {
+                "write": 74,
+                "part": "seal",
+                "start": 3325,
+                "end": 3372
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 75,
+            "start": 3372,
+            "end": 3419,
+            "at": 1694.1000000238419,
+            "pieces": [
+              {
+                "write": 75,
+                "part": "seal",
+                "start": 3372,
+                "end": 3419
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 76,
+            "start": 3419,
+            "end": 3466,
+            "at": 1711.5,
+            "pieces": [
+              {
+                "write": 76,
+                "part": "seal",
+                "start": 3419,
+                "end": 3466
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 77,
+            "start": 3466,
+            "end": 3480,
+            "at": 1729.5,
+            "pieces": [
+              {
+                "write": 77,
+                "part": "seal",
+                "start": 3466,
+                "end": 3480
+              }
+            ],
+            "unmatched": 0
+          }
+        ],
+        "accounting": {
+          "issues": [],
+          "matched": 3480,
+          "missing": 0,
+          "unread": 0
+        },
+        "notes": []
+      }
+    },
+    "bundle": {
+      "saved": {
+        "version": 1,
+        "run": "8a6ad589-d27d-403c-a2eb-7758c54f0c3b",
+        "edition": {
+          "id": "tidal",
+          "title": "Tidal crossing",
+          "date": "2026-12-08"
+        },
+        "profile": "bundle",
+        "clocks": {
+          "browser": "Milliseconds from browser dispatch setup",
+          "intersectionOrigin": 2315,
+          "sender": "Milliseconds from server beginning its write loop"
+        },
+        "browser": {
+          "elapsed": 259,
+          "outcome": {
+            "state": "sealed",
+            "reason": "All transmitted columns accounted for",
+            "frames": 6,
+            "committedBytes": 3480,
+            "trailingBytes": 0
+          },
+          "bytes": 3480,
+          "header": {
+            "status": 200,
+            "at": 5.100000023841858
+          },
+          "resource": {
+            "name": "http://127.0.0.1:35045/api/stream/8a6ad589-d27d-403c-a2eb-7758c54f0c3b",
+            "initiator": "fetch",
+            "protocol": "http/1.1",
+            "start": 3.400000035762787,
+            "request": 4,
+            "responseStart": 4.300000011920929,
+            "responseEnd": 254.4000000357628,
+            "duration": 251,
+            "encoded": 3480,
+            "decoded": 3480,
+            "transferred": 3780,
+            "status": 200
+          },
+          "reads": [
+            {
+              "index": 0,
+              "start": 0,
+              "end": 250,
+              "at": 5.2
+            },
+            {
+              "index": 1,
+              "start": 250,
+              "end": 3480,
+              "at": 254.7
+            }
+          ],
+          "frames": [
+            {
+              "ordinal": 0,
+              "kind": "cover",
+              "column": null,
+              "start": 0,
+              "end": 250,
+              "read": 0,
+              "at": 5.5
+            },
+            {
+              "ordinal": 1,
+              "kind": "column",
+              "column": "crossing",
+              "start": 250,
+              "end": 1155,
+              "read": 1,
+              "at": 254.9
+            },
+            {
+              "ordinal": 2,
+              "kind": "column",
+              "column": "meadow",
+              "start": 1155,
+              "end": 1973,
+              "read": 1,
+              "at": 255.1
+            },
+            {
+              "ordinal": 3,
+              "kind": "column",
+              "column": "pier",
+              "start": 1973,
+              "end": 2780,
+              "read": 1,
+              "at": 255.2
+            },
+            {
+              "ordinal": 4,
+              "kind": "column",
+              "column": "ledger",
+              "start": 2780,
+              "end": 3325,
+              "read": 1,
+              "at": 255.3
+            },
+            {
+              "ordinal": 5,
+              "kind": "seal",
+              "column": null,
+              "start": 3325,
+              "end": 3480,
+              "read": 1,
+              "at": 255.4
+            }
+          ],
+          "exposures": [
+            {
+              "column": "crossing",
+              "visible": true,
+              "at": 259.6,
+              "ratio": 0.4793395698070526,
+              "width": 616.71875,
+              "height": 170.5625,
+              "sampledAt": 2573.699999988079
+            }
+          ],
+          "visits": [],
+          "milestones": [
+            {
+              "id": "crossing",
+              "title": "Crossing log",
+              "required": true,
+              "start": 250,
+              "end": 1155,
+              "firstRead": 1,
+              "lastRead": 1,
+              "arrived": 254.9000000357628,
+              "seen": 259.60000002384186,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": 4.699999988079071
+            },
+            {
+              "id": "meadow",
+              "title": "Salt meadow",
+              "required": true,
+              "start": 1155,
+              "end": 1973,
+              "firstRead": 1,
+              "lastRead": 1,
+              "arrived": 255.10000002384186,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            },
+            {
+              "id": "pier",
+              "title": "Pier notebook",
+              "required": true,
+              "start": 1973,
+              "end": 2780,
+              "firstRead": 1,
+              "lastRead": 1,
+              "arrived": 255.19999998807907,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            },
+            {
+              "id": "ledger",
+              "title": "Pocket ledger",
+              "required": false,
+              "start": 2780,
+              "end": 3325,
+              "firstRead": 1,
+              "lastRead": 1,
+              "arrived": 255.30000001192093,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            }
+          ],
+          "timing": {
+            "byteCount": 3480,
+            "readCount": 2,
+            "frameCount": 6,
+            "columnCount": 4,
+            "completeBytes": 3480,
+            "pendingBytes": 0,
+            "firstByte": 5.199999988079071,
+            "lastByte": 254.69999998807907,
+            "firstColumn": 254.9000000357628,
+            "lastColumn": 255.30000001192093,
+            "range": 249.5,
+            "throughput": 12945.891783567135,
+            "silence": {
+              "duration": 249.5,
+              "from": 5.199999988079071,
+              "to": 254.69999998807907,
+              "byte": 250,
+              "read": 1
+            },
+            "firstSeen": 259.60000002384186,
+            "firstSeenColumn": "crossing",
+            "waitingForBody": 0.30000001192092896,
+            "networkBody": 250.10000002384186
+          }
+        },
+        "sender": {
+          "id": "8a6ad589-d27d-403c-a2eb-7758c54f0c3b",
+          "state": "finished",
+          "reason": null,
+          "writtenBytes": 3480,
+          "expectedBytes": 3480,
+          "elapsed": 250.26818300000014,
+          "blockedWrites": 0,
+          "writes": [
+            {
+              "index": 0,
+              "part": "cover",
+              "kind": "cover",
+              "start": 0,
+              "end": 250,
+              "scheduled": 0,
+              "at": 0.114,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 1,
+              "part": "body",
+              "kind": "bundle",
+              "start": 250,
+              "end": 3480,
+              "scheduled": 250,
+              "at": 250.033,
+              "final": true,
+              "backedUp": false
+            }
+          ]
+        },
+        "coverage": [
+          {
+            "read": 0,
+            "start": 0,
+            "end": 250,
+            "at": 5.199999988079071,
+            "pieces": [
+              {
+                "write": 0,
+                "part": "cover",
+                "start": 0,
+                "end": 250
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 1,
+            "start": 250,
+            "end": 3480,
+            "at": 254.69999998807907,
+            "pieces": [
+              {
+                "write": 1,
+                "part": "body",
+                "start": 250,
+                "end": 3480
+              }
+            ],
+            "unmatched": 0
+          }
+        ],
+        "accounting": {
+          "issues": [],
+          "matched": 3480,
+          "missing": 0,
+          "unread": 0
+        },
+        "notes": []
+      }
+    },
+    "extract": {
+      "rows": [
+        [
+          "crossing",
+          "full"
+        ],
+        [
+          "meadow",
+          "waiting"
+        ],
+        [
+          "pier",
+          "digest"
+        ],
+        [
+          "ledger",
+          "waiting"
+        ]
+      ],
+      "saved": {
+        "version": 1,
+        "run": "06f93afc-6d0d-40e6-91aa-63333abc135c",
+        "edition": {
+          "id": "tidal",
+          "title": "Tidal crossing",
+          "date": "2026-12-08"
+        },
+        "profile": "extract",
+        "clocks": {
+          "browser": "Milliseconds from browser dispatch setup",
+          "intersectionOrigin": 2624.100000023842,
+          "sender": "Milliseconds from server beginning its write loop"
+        },
+        "browser": {
+          "elapsed": 463,
+          "outcome": {
+            "state": "sealed",
+            "reason": "All transmitted columns accounted for",
+            "frames": 5,
+            "committedBytes": 2673,
+            "trailingBytes": 0
+          },
+          "bytes": 2673,
+          "header": {
+            "status": 200,
+            "at": 4.5
+          },
+          "resource": {
+            "name": "http://127.0.0.1:35045/api/stream/06f93afc-6d0d-40e6-91aa-63333abc135c",
+            "initiator": "fetch",
+            "protocol": "http/1.1",
+            "start": 3.099999964237213,
+            "request": 3.599999964237213,
+            "responseStart": 3.899999976158142,
+            "responseEnd": 457.80000001192093,
+            "duration": 454.7000000476837,
+            "encoded": 2673,
+            "decoded": 2673,
+            "transferred": 2973,
+            "status": 200
+          },
+          "reads": [
+            {
+              "index": 0,
+              "start": 0,
+              "end": 211,
+              "at": 4.6
+            },
+            {
+              "index": 1,
+              "start": 211,
+              "end": 250,
+              "at": 10.6
+            },
+            {
+              "index": 2,
+              "start": 250,
+              "end": 461,
+              "at": 106.8
+            },
+            {
+              "index": 3,
+              "start": 461,
+              "end": 672,
+              "at": 114.3
+            },
+            {
+              "index": 4,
+              "start": 672,
+              "end": 883,
+              "at": 121.5
+            },
+            {
+              "index": 5,
+              "start": 883,
+              "end": 1094,
+              "at": 128.6
+            },
+            {
+              "index": 6,
+              "start": 1094,
+              "end": 1155,
+              "at": 136.3
+            },
+            {
+              "index": 7,
+              "start": 1155,
+              "end": 1366,
+              "at": 231.9
+            },
+            {
+              "index": 8,
+              "start": 1366,
+              "end": 1577,
+              "at": 239.5
+            },
+            {
+              "index": 9,
+              "start": 1577,
+              "end": 1788,
+              "at": 246.7
+            },
+            {
+              "index": 10,
+              "start": 1788,
+              "end": 1973,
+              "at": 253.1
+            },
+            {
+              "index": 11,
+              "start": 1973,
+              "end": 2184,
+              "at": 347.7
+            },
+            {
+              "index": 12,
+              "start": 2184,
+              "end": 2395,
+              "at": 356
+            },
+            {
+              "index": 13,
+              "start": 2395,
+              "end": 2518,
+              "at": 363.1
+            },
+            {
+              "index": 14,
+              "start": 2518,
+              "end": 2673,
+              "at": 458
+            }
+          ],
+          "frames": [
+            {
+              "ordinal": 0,
+              "kind": "cover",
+              "column": null,
+              "start": 0,
+              "end": 250,
+              "read": 1,
+              "at": 10.9
+            },
+            {
+              "ordinal": 1,
+              "kind": "column",
+              "column": "crossing",
+              "start": 250,
+              "end": 1155,
+              "read": 6,
+              "at": 136.4
+            },
+            {
+              "ordinal": 2,
+              "kind": "column",
+              "column": "meadow",
+              "start": 1155,
+              "end": 1973,
+              "read": 10,
+              "at": 253.3
+            },
+            {
+              "ordinal": 3,
+              "kind": "column",
+              "column": "ledger",
+              "start": 1973,
+              "end": 2518,
+              "read": 13,
+              "at": 363.3
+            },
+            {
+              "ordinal": 4,
+              "kind": "seal",
+              "column": null,
+              "start": 2518,
+              "end": 2673,
+              "read": 14,
+              "at": 458.1
+            }
+          ],
+          "exposures": [
+            {
+              "column": "crossing",
+              "visible": true,
+              "at": 141,
+              "ratio": 0.4793395698070526,
+              "width": 616.71875,
+              "height": 170.5625,
+              "sampledAt": 2764.900000035763
+            }
+          ],
+          "visits": [
+            {
+              "edition": "tidal",
+              "column": "pier",
+              "tier": "digest",
+              "at": 491.4
+            }
+          ],
+          "milestones": [
+            {
+              "id": "crossing",
+              "title": "Crossing log",
+              "required": true,
+              "start": 250,
+              "end": 1155,
+              "firstRead": 2,
+              "lastRead": 6,
+              "arrived": 136.39999997615814,
+              "seen": 141,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": 4.600000023841858
+            },
+            {
+              "id": "meadow",
+              "title": "Salt meadow",
+              "required": true,
+              "start": 1155,
+              "end": 1973,
+              "firstRead": 7,
+              "lastRead": 10,
+              "arrived": 253.30000001192093,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            },
+            {
+              "id": "pier",
+              "title": "Pier notebook",
+              "required": true,
+              "start": null,
+              "end": null,
+              "firstRead": null,
+              "lastRead": null,
+              "arrived": null,
+              "seen": null,
+              "visits": 1,
+              "firstVisit": 491.39999997615814,
+              "lastTier": "digest",
+              "presentationLag": null
+            },
+            {
+              "id": "ledger",
+              "title": "Pocket ledger",
+              "required": false,
+              "start": 1973,
+              "end": 2518,
+              "firstRead": 11,
+              "lastRead": 13,
+              "arrived": 363.30000001192093,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            }
+          ],
+          "timing": {
+            "byteCount": 2673,
+            "readCount": 15,
+            "frameCount": 5,
+            "columnCount": 3,
+            "completeBytes": 2673,
+            "pendingBytes": 0,
+            "firstByte": 4.599999964237213,
+            "lastByte": 458,
+            "firstColumn": 136.39999997615814,
+            "lastColumn": 363.30000001192093,
+            "range": 453.4000000357628,
+            "throughput": 5430.083810775926,
+            "silence": {
+              "duration": 96.20000004768372,
+              "from": 10.599999964237213,
+              "to": 106.80000001192093,
+              "byte": 250,
+              "read": 2
+            },
+            "firstSeen": 141,
+            "firstSeenColumn": "crossing",
+            "waitingForBody": 0.30000001192092896,
+            "networkBody": 453.9000000357628
+          }
+        },
+        "sender": {
+          "id": "06f93afc-6d0d-40e6-91aa-63333abc135c",
+          "state": "finished",
+          "reason": null,
+          "writtenBytes": 2673,
+          "expectedBytes": 2673,
+          "elapsed": 453.9905899999999,
+          "blockedWrites": 0,
+          "writes": [
+            {
+              "index": 0,
+              "part": "cover",
+              "kind": "cover",
+              "start": 0,
+              "end": 211,
+              "scheduled": 0,
+              "at": 0.095,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 1,
+              "part": "cover",
+              "kind": "cover",
+              "start": 211,
+              "end": 250,
+              "scheduled": 7,
+              "at": 6.495,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 2,
+              "part": "crossing",
+              "kind": "column",
+              "start": 250,
+              "end": 461,
+              "scheduled": 102,
+              "at": 102.579,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 3,
+              "part": "crossing",
+              "kind": "column",
+              "start": 461,
+              "end": 672,
+              "scheduled": 109,
+              "at": 110.069,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 4,
+              "part": "crossing",
+              "kind": "column",
+              "start": 672,
+              "end": 883,
+              "scheduled": 116,
+              "at": 117.191,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 5,
+              "part": "crossing",
+              "kind": "column",
+              "start": 883,
+              "end": 1094,
+              "scheduled": 123,
+              "at": 124.354,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 6,
+              "part": "crossing",
+              "kind": "column",
+              "start": 1094,
+              "end": 1155,
+              "scheduled": 130,
+              "at": 131.755,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 7,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1155,
+              "end": 1366,
+              "scheduled": 225,
+              "at": 227.526,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 8,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1366,
+              "end": 1577,
+              "scheduled": 232,
+              "at": 235,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 9,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1577,
+              "end": 1788,
+              "scheduled": 239,
+              "at": 242.232,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 10,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1788,
+              "end": 1973,
+              "scheduled": 246,
+              "at": 248.784,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 11,
+              "part": "ledger",
+              "kind": "column",
+              "start": 1973,
+              "end": 2184,
+              "scheduled": 341,
+              "at": 343.517,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 12,
+              "part": "ledger",
+              "kind": "column",
+              "start": 2184,
+              "end": 2395,
+              "scheduled": 348,
+              "at": 351.604,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 13,
+              "part": "ledger",
+              "kind": "column",
+              "start": 2395,
+              "end": 2518,
+              "scheduled": 355,
+              "at": 358.921,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 14,
+              "part": "seal",
+              "kind": "seal",
+              "start": 2518,
+              "end": 2673,
+              "scheduled": 450,
+              "at": 453.782,
+              "final": true,
+              "backedUp": false
+            }
+          ]
+        },
+        "coverage": [
+          {
+            "read": 0,
+            "start": 0,
+            "end": 211,
+            "at": 4.599999964237213,
+            "pieces": [
+              {
+                "write": 0,
+                "part": "cover",
+                "start": 0,
+                "end": 211
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 1,
+            "start": 211,
+            "end": 250,
+            "at": 10.599999964237213,
+            "pieces": [
+              {
+                "write": 1,
+                "part": "cover",
+                "start": 211,
+                "end": 250
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 2,
+            "start": 250,
+            "end": 461,
+            "at": 106.80000001192093,
+            "pieces": [
+              {
+                "write": 2,
+                "part": "crossing",
+                "start": 250,
+                "end": 461
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 3,
+            "start": 461,
+            "end": 672,
+            "at": 114.30000001192093,
+            "pieces": [
+              {
+                "write": 3,
+                "part": "crossing",
+                "start": 461,
+                "end": 672
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 4,
+            "start": 672,
+            "end": 883,
+            "at": 121.5,
+            "pieces": [
+              {
+                "write": 4,
+                "part": "crossing",
+                "start": 672,
+                "end": 883
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 5,
+            "start": 883,
+            "end": 1094,
+            "at": 128.5999999642372,
+            "pieces": [
+              {
+                "write": 5,
+                "part": "crossing",
+                "start": 883,
+                "end": 1094
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 6,
+            "start": 1094,
+            "end": 1155,
+            "at": 136.30000001192093,
+            "pieces": [
+              {
+                "write": 6,
+                "part": "crossing",
+                "start": 1094,
+                "end": 1155
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 7,
+            "start": 1155,
+            "end": 1366,
+            "at": 231.89999997615814,
+            "pieces": [
+              {
+                "write": 7,
+                "part": "meadow",
+                "start": 1155,
+                "end": 1366
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 8,
+            "start": 1366,
+            "end": 1577,
+            "at": 239.5,
+            "pieces": [
+              {
+                "write": 8,
+                "part": "meadow",
+                "start": 1366,
+                "end": 1577
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 9,
+            "start": 1577,
+            "end": 1788,
+            "at": 246.69999998807907,
+            "pieces": [
+              {
+                "write": 9,
+                "part": "meadow",
+                "start": 1577,
+                "end": 1788
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 10,
+            "start": 1788,
+            "end": 1973,
+            "at": 253.0999999642372,
+            "pieces": [
+              {
+                "write": 10,
+                "part": "meadow",
+                "start": 1788,
+                "end": 1973
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 11,
+            "start": 1973,
+            "end": 2184,
+            "at": 347.69999998807907,
+            "pieces": [
+              {
+                "write": 11,
+                "part": "ledger",
+                "start": 1973,
+                "end": 2184
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 12,
+            "start": 2184,
+            "end": 2395,
+            "at": 356,
+            "pieces": [
+              {
+                "write": 12,
+                "part": "ledger",
+                "start": 2184,
+                "end": 2395
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 13,
+            "start": 2395,
+            "end": 2518,
+            "at": 363.0999999642372,
+            "pieces": [
+              {
+                "write": 13,
+                "part": "ledger",
+                "start": 2395,
+                "end": 2518
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 14,
+            "start": 2518,
+            "end": 2673,
+            "at": 458,
+            "pieces": [
+              {
+                "write": 14,
+                "part": "seal",
+                "start": 2518,
+                "end": 2673
+              }
+            ],
+            "unmatched": 0
+          }
+        ],
+        "accounting": {
+          "issues": [],
+          "matched": 2673,
+          "missing": 0,
+          "unread": 0
+        },
+        "notes": []
+      }
+    },
+    "broken": {
+      "rows": [
+        [
+          "crossing",
+          "full"
+        ],
+        [
+          "meadow",
+          "digest"
+        ],
+        [
+          "pier",
+          "digest"
+        ],
+        [
+          "ledger",
+          "digest"
+        ]
+      ],
+      "saved": {
+        "version": 1,
+        "run": "db7f40c0-7dd0-441f-b77c-632d106409de",
+        "edition": {
+          "id": "tidal",
+          "title": "Tidal crossing",
+          "date": "2026-12-08"
+        },
+        "profile": "broken",
+        "clocks": {
+          "browser": "Milliseconds from browser dispatch setup",
+          "intersectionOrigin": 3185.400000035763,
+          "sender": "Milliseconds from server beginning its write loop"
+        },
+        "browser": {
+          "elapsed": 339.39999997615814,
+          "outcome": {
+            "state": "partial",
+            "reason": "Stream ended with 409 unfinished bytes",
+            "frames": 2,
+            "committedBytes": 1155,
+            "trailingBytes": 409
+          },
+          "bytes": 1564,
+          "header": {
+            "status": 200,
+            "at": 5.299999952316284
+          },
+          "resource": {
+            "name": "http://127.0.0.1:35045/api/stream/db7f40c0-7dd0-441f-b77c-632d106409de",
+            "initiator": "fetch",
+            "protocol": "http/1.1",
+            "start": 3.699999988079071,
+            "request": 4.299999952316284,
+            "responseStart": 4.5,
+            "responseEnd": 338.7999999523163,
+            "duration": 335.0999999642372,
+            "encoded": 1564,
+            "decoded": 1564,
+            "transferred": 1864,
+            "status": 200
+          },
+          "reads": [
+            {
+              "index": 0,
+              "start": 0,
+              "end": 111,
+              "at": 5.4
+            },
+            {
+              "index": 1,
+              "start": 111,
+              "end": 222,
+              "at": 11.9
+            },
+            {
+              "index": 2,
+              "start": 222,
+              "end": 250,
+              "at": 18.6
+            },
+            {
+              "index": 3,
+              "start": 250,
+              "end": 361,
+              "at": 139.3
+            },
+            {
+              "index": 4,
+              "start": 361,
+              "end": 472,
+              "at": 146.3
+            },
+            {
+              "index": 5,
+              "start": 472,
+              "end": 583,
+              "at": 154.2
+            },
+            {
+              "index": 6,
+              "start": 583,
+              "end": 694,
+              "at": 162.1
+            },
+            {
+              "index": 7,
+              "start": 694,
+              "end": 805,
+              "at": 169
+            },
+            {
+              "index": 8,
+              "start": 805,
+              "end": 916,
+              "at": 177.5
+            },
+            {
+              "index": 9,
+              "start": 916,
+              "end": 1027,
+              "at": 184.2
+            },
+            {
+              "index": 10,
+              "start": 1027,
+              "end": 1138,
+              "at": 191.8
+            },
+            {
+              "index": 11,
+              "start": 1138,
+              "end": 1155,
+              "at": 197.9
+            },
+            {
+              "index": 12,
+              "start": 1155,
+              "end": 1266,
+              "at": 318.4
+            },
+            {
+              "index": 13,
+              "start": 1266,
+              "end": 1377,
+              "at": 325.1
+            },
+            {
+              "index": 14,
+              "start": 1377,
+              "end": 1488,
+              "at": 332.1
+            },
+            {
+              "index": 15,
+              "start": 1488,
+              "end": 1564,
+              "at": 339
+            }
+          ],
+          "frames": [
+            {
+              "ordinal": 0,
+              "kind": "cover",
+              "column": null,
+              "start": 0,
+              "end": 250,
+              "read": 2,
+              "at": 18.9
+            },
+            {
+              "ordinal": 1,
+              "kind": "column",
+              "column": "crossing",
+              "start": 250,
+              "end": 1155,
+              "read": 11,
+              "at": 198
+            }
+          ],
+          "exposures": [
+            {
+              "column": "crossing",
+              "visible": true,
+              "at": 203.6,
+              "ratio": 0.4793395698070526,
+              "width": 616.71875,
+              "height": 170.5625,
+              "sampledAt": 3388.800000011921
+            }
+          ],
+          "visits": [
+            {
+              "edition": "tidal",
+              "column": "meadow",
+              "tier": "digest",
+              "at": 369
+            }
+          ],
+          "milestones": [
+            {
+              "id": "crossing",
+              "title": "Crossing log",
+              "required": true,
+              "start": 250,
+              "end": 1155,
+              "firstRead": 3,
+              "lastRead": 11,
+              "arrived": 198,
+              "seen": 203.5999999642372,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": 5.599999964237213
+            },
+            {
+              "id": "meadow",
+              "title": "Salt meadow",
+              "required": true,
+              "start": null,
+              "end": null,
+              "firstRead": null,
+              "lastRead": null,
+              "arrived": null,
+              "seen": null,
+              "visits": 1,
+              "firstVisit": 369,
+              "lastTier": "digest",
+              "presentationLag": null
+            },
+            {
+              "id": "pier",
+              "title": "Pier notebook",
+              "required": true,
+              "start": null,
+              "end": null,
+              "firstRead": null,
+              "lastRead": null,
+              "arrived": null,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            },
+            {
+              "id": "ledger",
+              "title": "Pocket ledger",
+              "required": false,
+              "start": null,
+              "end": null,
+              "firstRead": null,
+              "lastRead": null,
+              "arrived": null,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            }
+          ],
+          "timing": {
+            "byteCount": 1564,
+            "readCount": 16,
+            "frameCount": 2,
+            "columnCount": 1,
+            "completeBytes": 1155,
+            "pendingBytes": 409,
+            "firstByte": 5.399999976158142,
+            "lastByte": 339,
+            "firstColumn": 198,
+            "lastColumn": 198,
+            "range": 333.60000002384186,
+            "throughput": 4355.515587218694,
+            "silence": {
+              "duration": 120.69999998807907,
+              "from": 18.599999964237213,
+              "to": 139.29999995231628,
+              "byte": 250,
+              "read": 3
+            },
+            "firstSeen": 203.5999999642372,
+            "firstSeenColumn": "crossing",
+            "waitingForBody": 0.20000004768371582,
+            "networkBody": 334.2999999523163
+          }
+        },
+        "sender": {
+          "id": "db7f40c0-7dd0-441f-b77c-632d106409de",
+          "state": "interrupted",
+          "reason": "Dispatch closed before the seal",
+          "writtenBytes": 1564,
+          "expectedBytes": 1564,
+          "elapsed": 334.3604720000003,
+          "blockedWrites": 0,
+          "writes": [
+            {
+              "index": 0,
+              "part": "cover",
+              "kind": "cover",
+              "start": 0,
+              "end": 111,
+              "scheduled": 0,
+              "at": 0.108,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 1,
+              "part": "cover",
+              "kind": "cover",
+              "start": 111,
+              "end": 222,
+              "scheduled": 7,
+              "at": 7.071,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 2,
+              "part": "cover",
+              "kind": "cover",
+              "start": 222,
+              "end": 250,
+              "scheduled": 14,
+              "at": 13.925,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 3,
+              "part": "crossing",
+              "kind": "column",
+              "start": 250,
+              "end": 361,
+              "scheduled": 134,
+              "at": 134.336,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 4,
+              "part": "crossing",
+              "kind": "column",
+              "start": 361,
+              "end": 472,
+              "scheduled": 141,
+              "at": 141.544,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 5,
+              "part": "crossing",
+              "kind": "column",
+              "start": 472,
+              "end": 583,
+              "scheduled": 148,
+              "at": 149.448,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 6,
+              "part": "crossing",
+              "kind": "column",
+              "start": 583,
+              "end": 694,
+              "scheduled": 155,
+              "at": 157.25,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 7,
+              "part": "crossing",
+              "kind": "column",
+              "start": 694,
+              "end": 805,
+              "scheduled": 162,
+              "at": 164.211,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 8,
+              "part": "crossing",
+              "kind": "column",
+              "start": 805,
+              "end": 916,
+              "scheduled": 169,
+              "at": 171.562,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 9,
+              "part": "crossing",
+              "kind": "column",
+              "start": 916,
+              "end": 1027,
+              "scheduled": 176,
+              "at": 178.861,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 10,
+              "part": "crossing",
+              "kind": "column",
+              "start": 1027,
+              "end": 1138,
+              "scheduled": 183,
+              "at": 186.424,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 11,
+              "part": "crossing",
+              "kind": "column",
+              "start": 1138,
+              "end": 1155,
+              "scheduled": 190,
+              "at": 192.805,
+              "final": true,
+              "backedUp": false
+            },
+            {
+              "index": 12,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1155,
+              "end": 1266,
+              "scheduled": 310,
+              "at": 313.38,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 13,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1266,
+              "end": 1377,
+              "scheduled": 317,
+              "at": 320.251,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 14,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1377,
+              "end": 1488,
+              "scheduled": 324,
+              "at": 327.249,
+              "final": false,
+              "backedUp": false
+            },
+            {
+              "index": 15,
+              "part": "meadow",
+              "kind": "column",
+              "start": 1488,
+              "end": 1564,
+              "scheduled": 331,
+              "at": 334.179,
+              "final": false,
+              "backedUp": false
+            }
+          ]
+        },
+        "coverage": [
+          {
+            "read": 0,
+            "start": 0,
+            "end": 111,
+            "at": 5.399999976158142,
+            "pieces": [
+              {
+                "write": 0,
+                "part": "cover",
+                "start": 0,
+                "end": 111
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 1,
+            "start": 111,
+            "end": 222,
+            "at": 11.899999976158142,
+            "pieces": [
+              {
+                "write": 1,
+                "part": "cover",
+                "start": 111,
+                "end": 222
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 2,
+            "start": 222,
+            "end": 250,
+            "at": 18.599999964237213,
+            "pieces": [
+              {
+                "write": 2,
+                "part": "cover",
+                "start": 222,
+                "end": 250
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 3,
+            "start": 250,
+            "end": 361,
+            "at": 139.29999995231628,
+            "pieces": [
+              {
+                "write": 3,
+                "part": "crossing",
+                "start": 250,
+                "end": 361
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 4,
+            "start": 361,
+            "end": 472,
+            "at": 146.29999995231628,
+            "pieces": [
+              {
+                "write": 4,
+                "part": "crossing",
+                "start": 361,
+                "end": 472
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 5,
+            "start": 472,
+            "end": 583,
+            "at": 154.19999998807907,
+            "pieces": [
+              {
+                "write": 5,
+                "part": "crossing",
+                "start": 472,
+                "end": 583
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 6,
+            "start": 583,
+            "end": 694,
+            "at": 162.0999999642372,
+            "pieces": [
+              {
+                "write": 6,
+                "part": "crossing",
+                "start": 583,
+                "end": 694
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 7,
+            "start": 694,
+            "end": 805,
+            "at": 169,
+            "pieces": [
+              {
+                "write": 7,
+                "part": "crossing",
+                "start": 694,
+                "end": 805
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 8,
+            "start": 805,
+            "end": 916,
+            "at": 177.5,
+            "pieces": [
+              {
+                "write": 8,
+                "part": "crossing",
+                "start": 805,
+                "end": 916
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 9,
+            "start": 916,
+            "end": 1027,
+            "at": 184.19999998807907,
+            "pieces": [
+              {
+                "write": 9,
+                "part": "crossing",
+                "start": 916,
+                "end": 1027
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 10,
+            "start": 1027,
+            "end": 1138,
+            "at": 191.79999995231628,
+            "pieces": [
+              {
+                "write": 10,
+                "part": "crossing",
+                "start": 1027,
+                "end": 1138
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 11,
+            "start": 1138,
+            "end": 1155,
+            "at": 197.89999997615814,
+            "pieces": [
+              {
+                "write": 11,
+                "part": "crossing",
+                "start": 1138,
+                "end": 1155
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 12,
+            "start": 1155,
+            "end": 1266,
+            "at": 318.39999997615814,
+            "pieces": [
+              {
+                "write": 12,
+                "part": "meadow",
+                "start": 1155,
+                "end": 1266
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 13,
+            "start": 1266,
+            "end": 1377,
+            "at": 325.0999999642372,
+            "pieces": [
+              {
+                "write": 13,
+                "part": "meadow",
+                "start": 1266,
+                "end": 1377
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 14,
+            "start": 1377,
+            "end": 1488,
+            "at": 332.0999999642372,
+            "pieces": [
+              {
+                "write": 14,
+                "part": "meadow",
+                "start": 1377,
+                "end": 1488
+              }
+            ],
+            "unmatched": 0
+          },
+          {
+            "read": 15,
+            "start": 1488,
+            "end": 1564,
+            "at": 339,
+            "pieces": [
+              {
+                "write": 15,
+                "part": "meadow",
+                "start": 1488,
+                "end": 1564
+              }
+            ],
+            "unmatched": 0
+          }
+        ],
+        "accounting": {
+          "issues": [],
+          "matched": 1564,
+          "missing": 0,
+          "unread": 0
+        },
+        "notes": []
+      }
+    },
+    "cancelled": {
+      "saved": {
+        "version": 1,
+        "run": "e43901a8-9c06-4876-9412-6e100ae7f9c4",
+        "edition": {
+          "id": "tidal",
+          "title": "Tidal crossing",
+          "date": "2026-12-08"
+        },
+        "profile": "field",
+        "clocks": {
+          "browser": "Milliseconds from browser dispatch setup",
+          "intersectionOrigin": 3631.100000023842,
+          "sender": "Milliseconds from server beginning its write loop"
+        },
+        "browser": {
+          "elapsed": 34.30000001192093,
+          "outcome": {
+            "state": "cancelled",
+            "reason": "Reader stopped this dispatch",
+            "frames": 1,
+            "committedBytes": 250,
+            "trailingBytes": 0
+          },
+          "bytes": 250,
+          "header": {
+            "status": 200,
+            "at": 7.399999976158142
+          },
+          "resource": {
+            "name": "http://127.0.0.1:35045/api/stream/e43901a8-9c06-4876-9412-6e100ae7f9c4",
+            "initiator": "fetch",
+            "protocol": "http/1.1",
+            "start": 4.599999964237213,
+            "request": 5.599999964237213,
+            "responseStart": 6,
+            "responseEnd": 34.89999997615814,
+            "duration": 30.30000001192093,
+            "encoded": 0,
+            "decoded": 0,
+            "transferred": 300,
+            "status": 0
+          },
+          "reads": [
+            {
+              "index": 0,
+              "start": 0,
+              "end": 250,
+              "at": 11.3
+            }
+          ],
+          "frames": [
+            {
+              "ordinal": 0,
+              "kind": "cover",
+              "column": null,
+              "start": 0,
+              "end": 250,
+              "read": 0,
+              "at": 11.4
+            }
+          ],
+          "exposures": [],
+          "visits": [],
+          "milestones": [
+            {
+              "id": "crossing",
+              "title": "Crossing log",
+              "required": true,
+              "start": null,
+              "end": null,
+              "firstRead": null,
+              "lastRead": null,
+              "arrived": null,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            },
+            {
+              "id": "meadow",
+              "title": "Salt meadow",
+              "required": true,
+              "start": null,
+              "end": null,
+              "firstRead": null,
+              "lastRead": null,
+              "arrived": null,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            },
+            {
+              "id": "pier",
+              "title": "Pier notebook",
+              "required": true,
+              "start": null,
+              "end": null,
+              "firstRead": null,
+              "lastRead": null,
+              "arrived": null,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            },
+            {
+              "id": "ledger",
+              "title": "Pocket ledger",
+              "required": false,
+              "start": null,
+              "end": null,
+              "firstRead": null,
+              "lastRead": null,
+              "arrived": null,
+              "seen": null,
+              "visits": 0,
+              "firstVisit": null,
+              "lastTier": null,
+              "presentationLag": null
+            }
+          ],
+          "timing": {
+            "byteCount": 250,
+            "readCount": 1,
+            "frameCount": 1,
+            "columnCount": 0,
+            "completeBytes": 250,
+            "pendingBytes": 0,
+            "firstByte": 11.300000011920929,
+            "lastByte": 11.300000011920929,
+            "firstColumn": null,
+            "lastColumn": null,
+            "range": 0,
+            "throughput": null,
+            "silence": {
+              "duration": 3.900000035762787,
+              "from": 7.399999976158142,
+              "to": 11.300000011920929,
+              "byte": 0,
+              "read": 0
+            },
+            "firstSeen": null,
+            "firstSeenColumn": null,
+            "waitingForBody": 0.40000003576278687,
+            "networkBody": 28.899999976158142
+          }
+        },
+        "sender": {
+          "id": "e43901a8-9c06-4876-9412-6e100ae7f9c4",
+          "state": "cancelled",
+          "reason": "Reader closed the stream",
+          "writtenBytes": 250,
+          "expectedBytes": 3480,
+          "elapsed": 30.894322000000102,
+          "blockedWrites": 0,
+          "writes": [
+            {
+              "index": 0,
+              "part": "cover",
+              "kind": "cover",
+              "start": 0,
+              "end": 250,
+              "scheduled": 0,
+              "at": 0.149,
+              "final": true,
+              "backedUp": false
+            }
+          ]
+        },
+        "coverage": [
+          {
+            "read": 0,
+            "start": 0,
+            "end": 250,
+            "at": 11.300000011920929,
+            "pieces": [
+              {
+                "write": 0,
+                "part": "cover",
+                "start": 0,
+                "end": 250
+              }
+            ],
+            "unmatched": 0
+          }
+        ],
+        "accounting": {
+          "issues": [],
+          "matched": 250,
+          "missing": 0,
+          "unread": 0
+        },
+        "notes": []
+      }
+    }
+  },
+  "requestedReadings": [
+    {
+      "edition": "tidal",
+      "column": "crossing",
+      "tier": "full"
+    },
+    {
+      "edition": "tidal",
+      "column": "meadow",
+      "tier": "full"
+    },
+    {
+      "edition": "tidal",
+      "column": null,
+      "tier": "volume"
+    },
+    {
+      "edition": "tidal",
+      "column": "pier",
+      "tier": "digest"
+    },
+    {
+      "edition": "tidal",
+      "column": "meadow",
+      "tier": "digest"
+    }
+  ]
+}

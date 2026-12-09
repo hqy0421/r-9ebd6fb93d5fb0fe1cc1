@@ -1,9 +1,13 @@
 const storageKey = 'streamfirst.visits.1';
 const tiers = new Set(['full', 'digest', 'volume']);
+const languages = new Set(['en', 'zh']);
 
 function validVisit(visit) {
   if (!visit || typeof visit.edition !== 'string' ||
       typeof visit.run !== 'string' || !tiers.has(visit.tier)) {
+    return false;
+  }
+  if (visit.lang !== undefined && (typeof visit.lang !== 'string' || !languages.has(visit.lang))) {
     return false;
   }
   if (!Number.isFinite(visit.at) || visit.at < 0 || visit.at > 8640000000000000) {
@@ -50,6 +54,7 @@ export class ReadingHistory {
       edition: route.edition,
       column: route.column,
       tier: route.tier,
+      lang: route.lang ?? 'en',
       at,
     };
     if (!validVisit(visit)) {

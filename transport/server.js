@@ -1,6 +1,7 @@
 import { createServer } from 'node:http';
 import { openCatalog } from '../edition/catalog.js';
-import { compileDelivery, listProfiles } from '../edition/plan.js';
+import { compileDelivery, listProfiles, listLanguageProfiles } from '../edition/plan.js';
+import { languageOptionsPayload } from '../edition/languages.js';
 import { materializeReading } from '../edition/reader.js';
 import { RunShelf } from './runs.js';
 import { sendDelivery } from './sender.js';
@@ -41,6 +42,8 @@ async function route(request, response, catalog, shelf) {
       json(response, 200, {
         editions: catalog.list(),
         profiles: listProfiles(),
+        languageProfiles: listLanguageProfiles(),
+        languages: languageOptionsPayload(),
       });
     }
     return;
@@ -66,6 +69,7 @@ async function route(request, response, catalog, shelf) {
       edition: input(params, 'edition'),
       tier: input(params, 'tier'),
       column: params.get('column'),
+      lang: params.get('lang'),
     });
     json(response, 200, reading);
     return;

@@ -1,0 +1,137 @@
+{
+  "chromium": "Chrome/156.0.8078.129",
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+  "origin": "http://127.0.0.1:46465",
+  "measuredAt": "2026-12-09T02:04:46.290Z",
+  "exceptions": [],
+  "consoleErrors": [],
+  "pickerOptions": {
+    "languages": [
+      [
+        "en",
+        "English"
+      ],
+      [
+        "zh",
+        "中文"
+      ]
+    ],
+    "profiles": [
+      "field",
+      "narrow",
+      "bundle",
+      "extract",
+      "broken",
+      "bilingual",
+      "polyglot",
+      "multilingual",
+      "interleaved",
+      "i18n",
+      "dual-language"
+    ],
+    "readerLanguages": []
+  },
+  "pierRowEn": {
+    "tier": "digest",
+    "lang": "en",
+    "pending": "false",
+    "label": "Read English digest",
+    "disabled": false,
+    "status": "sealed · 4/4 received · 1 ready · 1 digest only"
+  },
+  "pierDigestEn": {
+    "tierLine": "Pocket digest · English · 2026-12-08",
+    "selectValue": "en",
+    "readerOptions": [
+      [
+        "en",
+        "English"
+      ],
+      [
+        "zh",
+        "中文"
+      ]
+    ],
+    "article": {
+      "column": "pier",
+      "lang": "en"
+    },
+    "paragraphs": [
+      {
+        "text": "Read the pier scale from the sheltered side.",
+        "lang": "en",
+        "dataLang": "en"
+      }
+    ],
+    "bodyText": "03 / SoundingsRead the pier scale from the sheltered side."
+  },
+  "pierFullZh": {
+    "tierLine": "Column reading · 中文 · 2026-12-08",
+    "deskLanguage": "zh",
+    "paragraphs": [
+      {
+        "text": "两组测深记录夹着渡轮码头。",
+        "lang": "zh-Hans",
+        "dataLang": "zh"
+      },
+      {
+        "text": "下部桩柱上的漆痕属于不同的勘测年份。圆形黄铜盘是共同基准。",
+        "lang": "zh-Hans",
+        "dataLang": "zh"
+      },
+      {
+        "text": "傍晚微风沿河口向上移动时，内角能给出更稳定的读数。",
+        "lang": "zh-Hans",
+        "dataLang": "zh"
+      }
+    ],
+    "bodyText": "03 / 测深两组测深记录夹着渡轮码头。下部桩柱上的漆痕属于不同的勘测年份。圆形黄铜盘是共同基准。傍晚微风沿河口向上移动时，内角能给出更稳定的读数。基准 · 黄铜盘"
+  },
+  "crossingFullEn": {
+    "tier": "full",
+    "lang": "en",
+    "paragraphs": [
+      "The west footbridge opens after the first inspection.",
+      "At low water the pale marker is visible from both banks. Look along the outer rail for a second sightline to the inlet.",
+      "A small timber scale beside the landing shows how far the tide has climbed since the morning round."
+    ],
+    "bodyText": "01 / ChannelThe west footbridge opens after the first inspection.At low water the pale marker is visible from both banks. Look along the outer rail for a second sightline to the inlet.A small timber scale beside the landing shows how far the tide has climbed since the morning round.Survey reference · W-18Reading point · west landing"
+  },
+  "crossingFullZh": [
+    "西侧步行桥在第一次巡检之后开放。",
+    "低潮时，两岸都能看见那块浅色标志。沿着外侧栏杆望去，可找到通往入海口的第二条视线。",
+    "登陆点旁有一把小型木质标尺，显示自今早一轮巡查以来潮水上涨的高度。"
+  ],
+  "requestedReadings": [
+    {
+      "edition": "tidal",
+      "column": "pier",
+      "tier": "digest",
+      "lang": "en"
+    },
+    {
+      "edition": "tidal",
+      "column": "pier",
+      "tier": "full",
+      "lang": "zh"
+    },
+    {
+      "edition": "tidal",
+      "column": "pier",
+      "tier": "digest",
+      "lang": "en"
+    },
+    {
+      "edition": "tidal",
+      "column": "crossing",
+      "tier": "full",
+      "lang": "en"
+    },
+    {
+      "edition": "tidal",
+      "column": "crossing",
+      "tier": "full",
+      "lang": "zh"
+    }
+  ]
+}

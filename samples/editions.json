@@ -5,6 +5,13 @@
     "series": "Estuary notes",
     "description": "A walking dispatch from the crossing to the upper salt meadow.",
     "date": "2026-12-08",
+    "translations": {
+      "zh": {
+        "title": "潮汐渡口",
+        "series": "河口笔记",
+        "description": "一份从渡口走到上游盐沼的步行简报。"
+      }
+    },
     "cards": [
       {
         "id": "crossing",
@@ -20,7 +27,23 @@
           "Survey reference · W-18",
           "Reading point · west landing"
         ],
-        "required": true
+        "required": true,
+        "translations": {
+          "zh": {
+            "title": "渡口日志",
+            "eyebrow": "01 / 航道",
+            "abstract": "西侧步行桥在第一次巡检之后开放。",
+            "digest": "今天的渡口请走西岸登陆点。",
+            "body": [
+              "低潮时，两岸都能看见那块浅色标志。沿着外侧栏杆望去，可找到通往入海口的第二条视线。",
+              "登陆点旁有一把小型木质标尺，显示自今早一轮巡查以来潮水上涨的高度。"
+            ],
+            "notes": [
+              "测绘参考 · W-18",
+              "观读点 · 西岸登陆点"
+            ]
+          }
+        }
       },
       {
         "id": "meadow",
@@ -36,7 +59,23 @@
           "Transect · M4",
           "Observation · shell line"
         ],
-        "required": true
+        "required": true,
+        "translations": {
+          "zh": {
+            "title": "盐沼草甸",
+            "eyebrow": "02 / 样线",
+            "abstract": "一条高架木板路沿着潮间草甸的上缘延伸。",
+            "digest": "高处的木板路是始终干燥的连续路线。",
+            "body": [
+              "渠道边缘的新鲜草茎朝海的方向弯曲。旧贝壳线恰好位于木板路面之下。",
+              "在柳树处绕一个长弯，便可从同一高度看到两层台地。"
+            ],
+            "notes": [
+              "样线 · M4",
+              "观测 · 贝壳线"
+            ]
+          }
+        }
       },
       {
         "id": "pier",
@@ -51,7 +90,22 @@
         "notes": [
           "Datum · brass disc"
         ],
-        "required": true
+        "required": true,
+        "translations": {
+          "zh": {
+            "title": "码头笔记",
+            "eyebrow": "03 / 测深",
+            "abstract": "两组测深记录夹着渡轮码头。",
+            "digest": "从有遮蔽的一侧读取码头标尺。",
+            "body": [
+              "下部桩柱上的漆痕属于不同的勘测年份。圆形黄铜盘是共同基准。",
+              "傍晚微风沿河口向上移动时，内角能给出更稳定的读数。"
+            ],
+            "notes": [
+              "基准 · 黄铜盘"
+            ]
+          }
+        }
       },
       {
         "id": "ledger",
@@ -65,7 +119,21 @@
         "notes": [
           "Notebook · leaf 21"
         ],
-        "required": false
+        "required": false,
+        "translations": {
+          "zh": {
+            "title": "口袋账本",
+            "eyebrow": "04 / 附录",
+            "abstract": "田野账本记录各停靠点之间的距离。",
+            "digest": "把登陆点与草甸的记录保存在一起。",
+            "body": [
+              "回程步行测得 1.8 公里。一支铅笔箭头记录了样线所使用的方向。"
+            ],
+            "notes": [
+              "笔记本 · 第 21 叶"
+            ]
+          }
+        }
       }
     ]
   },
@@ -75,6 +143,13 @@
     "series": "Mountain notes",
     "description": "A paired set of viewpoints along the observatory ridge.",
     "date": "2026-12-08",
+    "translations": {
+      "zh": {
+        "title": "山脊穿越",
+        "series": "山岳笔记",
+        "description": "沿观测站山脊布置的一组成对观景点。"
+      }
+    },
     "cards": [
       {
         "id": "crossing",
@@ -89,7 +164,22 @@
         "notes": [
           "Station · R1"
         ],
-        "required": true
+        "required": true,
+        "translations": {
+          "zh": {
+            "title": "鞍口穿越",
+            "eyebrow": "01 / 接近",
+            "abstract": "狭窄的鞍部标志着两侧坡地之间的过渡。",
+            "digest": "沿南侧小径进入鞍部。",
+            "body": [
+              "从第一座石堆起，山脊向两侧坠落。灰色板岩取代了低处见到的红色砾石。",
+              "一条浅色石带恰好在避护所之前横穿小径。"
+            ],
+            "notes": [
+              "站位 · R1"
+            ]
+          }
+        }
       },
       {
         "id": "shelf",
@@ -104,7 +194,22 @@
         "notes": [
           "Section · W3"
         ],
-        "required": true
+        "required": true,
+        "translations": {
+          "zh": {
+            "title": "西侧台地",
+            "eyebrow": "02 / 剖面",
+            "abstract": "这片台地在一个连续崖面上露出三层岩层。",
+            "digest": "带标记的台地在避护所之外可以看到。",
+            "body": [
+              "下层裂成板片状，中层岩层则形成更圆的岩块。",
+              "两层之间一条暗色缝迹，沿整个坡面标出同一高程。"
+            ],
+            "notes": [
+              "剖面 · W3"
+            ]
+          }
+        }
       },
       {
         "id": "summit",
@@ -118,7 +223,21 @@
         "notes": [
           "Station · R4"
         ],
-        "required": true
+        "required": true,
+        "translations": {
+          "zh": {
+            "title": "峰顶视线",
+            "eyebrow": "03 / 方位",
+            "abstract": "一段短穿越把台地与峰顶风标连接起来。",
+            "digest": "从内嵌的黄铜点读取风标。",
+            "body": [
+              "旧观测柱与东侧缺口的中心对齐。天际线向湖泊方向下倾。"
+            ],
+            "notes": [
+              "站位 · R4"
+            ]
+          }
+        }
       },
       {
         "id": "ledger",
@@ -132,7 +251,21 @@
         "notes": [
           "Notebook · leaf 32"
         ],
-        "required": false
+        "required": false,
+        "translations": {
+          "zh": {
+            "title": "返回笔记",
+            "eyebrow": "04 / 附录",
+            "abstract": "一条返回路径沿着长满草的支脊延伸。",
+            "digest": "把最后一座石堆留在你的左侧。",
+            "body": [
+              "小径在石围场旁边与第一个站位重新汇合。"
+            ],
+            "notes": [
+              "笔记本 · 第 32 叶"
+            ]
+          }
+        }
       }
     ]
   }

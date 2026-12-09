@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
-const roots = new Set(['desk', 'observe', 'intake', 'reading']);
+const roots = new Set(['desk', 'edition', 'observe', 'intake', 'reading']);
 const types = new Map([
   ['js', 'text/javascript; charset=utf-8'],
   ['css', 'text/css; charset=utf-8'],
@@ -12,11 +12,8 @@ export function assetPath(pathname) {
   if (pathname === '/') {
     return 'desk/index.html';
   }
-  const match = /^\/([a-z]+)\/([a-z][a-z-]*\.(js|css))$/.exec(pathname);
+  const match = /^\/([a-z]+)\/([a-z][a-z0-9-]*\.(js|css))$/.exec(pathname);
   if (!match || !roots.has(match[1])) {
-    if (pathname === '/edition/frames.js') {
-      return 'edition/frames.js';
-    }
     return null;
   }
   return match[1] + '/' + match[2];

@@ -15,6 +15,7 @@
 <form id="controls" class="controls">
 <label>Field edition<select id="edition" required></select></label>
 <label>Delivery profile<select id="profile" required></select></label>
+<label>Reading language<select id="language" aria-label="Reading language"></select></label>
 <button id="start" class="primary" disabled>Receive edition</button>
 <button id="stop" type="button" disabled>Stop delivery</button>
 </form>
@@ -47,7 +48,13 @@
 </details>
 </main>
 <dialog id="reader" aria-labelledby="reader-title">
-<header><span id="reader-tier"></span><button id="return" autofocus>Return to desk</button></header>
+<header>
+  <span id="reader-tier"></span>
+  <label class="reader-language" for="reader-language">Language
+    <select id="reader-language" aria-label="Choose the reading language"></select>
+  </label>
+  <button id="return" autofocus>Return to desk</button>
+</header>
 <h2 id="reader-title"></h2>
 <div id="reader-body"></div>
 </dialog>

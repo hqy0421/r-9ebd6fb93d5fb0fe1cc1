@@ -72,6 +72,7 @@ export class DeskClient {
       edition: route.edition,
       column: route.column,
       tier: route.tier,
+      lang: route.lang ?? 'en',
     });
     return jsonResult(await fetch(url, { signal }));
   }

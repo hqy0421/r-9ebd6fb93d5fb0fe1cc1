@@ -76,6 +76,29 @@ dialog { color: inherit; width: min(640px, 92vw); max-height: 85vh; border: 1px 
 dialog::backdrop { background: rgb(26 39 34 / 48%); }
 dialog header { align-items: center; justify-content: space-between; }
 #reader-body ul { color: #53675b; font-size: .88rem; }
+.reader-language {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-inline-start: auto;
+  font-size: .78rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.reader-language select { padding: .32rem .5rem; font-size: .85rem; text-transform: none; letter-spacing: normal; }
+#window p[lang="zh-Hans"], #reader-body p[lang="zh-Hans"],
+#window article[lang="zh-Hans"], #reader-body article[lang="zh-Hans"] {
+  font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", Georgia, serif;
+}
+.index-row[data-language-pending="true"] .index-label b { color: #8a5a1d; }
+.index-row[data-tier="digest"] .index-label b::after {
+  content: " · digest";
+  font-family: inherit;
+  font-size: .78rem;
+  font-weight: 400;
+  color: #7a6a45;
+  letter-spacing: .04em;
+}
 .waterfall { margin: 1.35rem 1rem 1.2rem 0; }
 .waterfall-row {
   display: grid;

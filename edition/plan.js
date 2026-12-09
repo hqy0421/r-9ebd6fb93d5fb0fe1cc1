@@ -1,4 +1,10 @@
 import { encodeEdition } from './frames.js';
+import {
+  BILINGUAL_PROFILE,
+  BILINGUAL_PROFILE_ALIASES,
+  partialLanguageUnits,
+  normalizeLanguage,
+} from './languages.js';
 
 const profiles = new Map([
   ['field', {
@@ -28,12 +34,53 @@ const profiles = new Map([
   }],
 ]);
 
+// Alternate encodings kept out of the original five-profile contract but
+// available to callers and to the desk profile picker as language deliveries.
+const languageProfiles = new Map([
+  [BILINGUAL_PROFILE, {
+    id: BILINGUAL_PROFILE,
+    label: 'Bilingual interleaving',
+    note: 'English and Chinese paragraphs arrive interleaved; the selected English of the final required column stops halfway before the seal.',
+    gap: 42,
+    slice: 96,
+    pause: 6,
+    mode: 'paragraphs',
+    partial: { column: 'last-required', lang: 'en', ratio: 0.5 },
+  }],
+]);
+
+for (const alias of BILINGUAL_PROFILE_ALIASES) {
+  if (alias !== BILINGUAL_PROFILE) {
+    languageProfiles.set(alias, { ...languageProfiles.get(BILINGUAL_PROFILE), id: alias });
+  }
+}
+
 export function listProfiles() {
   return Array.from(profiles, ([id, profile]) => ({
     id,
     label: profile.label,
     note: profile.note,
   }));
+}
+
+export function listLanguageProfiles() {
+  return Array.from(languageProfiles.values(), profile => ({
+    id: profile.id,
+    label: profile.label + (profile.id === BILINGUAL_PROFILE ? '' : ' (' + profile.id + ')'),
+    note: profile.note,
+    languageMode: profile.mode,
+  }));
+}
+
+export function resolveProfile(profileId) {
+  if (profiles.has(profileId)) {
+    return { id: profileId, profile: profiles.get(profileId), kind: 'classic' };
+  }
+  if (languageProfiles.has(profileId)) {
+    const profile = languageProfiles.get(profileId);
+    return { id: BILINGUAL_PROFILE, profile, kind: 'language' };
+  }
+  throw new RangeError('Unknown delivery profile ' + profileId);
 }
 
 function selectColumns(edition, profile) {
@@ -77,22 +124,7 @@ function groupBody(writes) {
   ];
 }
 
-export function compileDelivery(edition, profileId) {
-  const profile = profiles.get(profileId);
-  if (!profile) {
-    throw new RangeError('Unknown delivery profile ' + profileId);
-  }
-  const cards = selectColumns(edition, profileId);
-  const frames = encodeEdition(edition, cards);
-  const writes = [];
-  for (const [index, frame] of frames.entries()) {
-    const cut = profileId === 'broken' && index === Math.min(2, cards.length);
-    writes.push(...splitWrites(frame, profile, cut));
-    if (cut) {
-      break;
-    }
-  }
-  const delivery = profileId === 'bundle' ? groupBody(writes) : writes;
+function finalizeSteps(delivery, profileId) {
   delivery[0].delay = 0;
   let offset = 0;
   let elapsed = 0;
@@ -109,11 +141,75 @@ export function compileDelivery(edition, profileId) {
     };
   });
   return {
-    edition: edition.id,
     profile: profileId,
     bytes: offset,
     steps,
-    sealed: profileId !== 'broken',
+    sealed: true,
     duration: elapsed,
+  };
+}
+
+// Build the interleaved paragraph delivery. The target column's selected
+// language is thinned to a prefix of its paragraphs while every other language
+// stays complete; the seal still accounts for every column shell.
+function compileLanguageDelivery(edition, requestedId, profile) {
+  const cards = edition.cards;
+  const pieces = encodeEdition(edition, cards, profile.mode);
+  const target = profile.partial;
+  const targetCard = target.column === 'last-required'
+    ? cards.filter(card => card.required).at(-1)
+    : cards.find(card => card.id === target.column);
+  if (!targetCard) {
+    throw new RangeError('Partial-language column is outside this edition');
+  }
+  const targetLang = normalizeLanguage(target.lang, targetCard.languages);
+  const keptUnits = partialLanguageUnits(targetCard, targetLang, target.ratio, targetCard.languages);
+  const kept = new Set(keptUnits.map(unit => unit.lang + ':' + unit.index));
+  const deliveredTarget = keptUnits.filter(unit => unit.lang === targetLang).length;
+  const selectedPieces = pieces.filter(piece => {
+    if (piece.kind !== 'paragraph' || piece.column !== targetCard.id) {
+      return true;
+    }
+    return kept.has(piece.lang + ':' + piece.index);
+  });
+  const writes = [];
+  for (const frame of selectedPieces) {
+    writes.push(...splitWrites(frame, profile, false));
+  }
+  return {
+    edition: edition.id,
+    ...finalizeSteps(writes, requestedId),
+    languageMode: profile.mode,
+    partialLanguage: {
+      column: targetCard.id,
+      lang: targetLang,
+      expected: targetCard.localizations[targetLang].body.length,
+      delivered: deliveredTarget,
+      keptUnits: kept.size,
+    },
+  };
+}
+
+export function compileDelivery(edition, profileId) {
+  const resolved = resolveProfile(profileId);
+  if (resolved.kind === 'language') {
+    return compileLanguageDelivery(edition, profileId, resolved.profile);
+  }
+  const profile = resolved.profile;
+  const cards = selectColumns(edition, profileId);
+  const frames = encodeEdition(edition, cards);
+  const writes = [];
+  for (const [index, frame] of frames.entries()) {
+    const cut = profileId === 'broken' && index === Math.min(2, cards.length);
+    writes.push(...splitWrites(frame, profile, cut));
+    if (cut) {
+      break;
+    }
+  }
+  const delivery = profileId === 'bundle' ? groupBody(writes) : writes;
+  return {
+    edition: edition.id,
+    ...finalizeSteps(delivery, profileId),
+    sealed: profileId !== 'broken',
   };
 }

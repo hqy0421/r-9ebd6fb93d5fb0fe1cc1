@@ -1,19 +1,26 @@
-import { columnAccess, volumeAccess } from './access.js';
+import { DEFAULT_LANGUAGE } from '../edition/languages.js';
+import { columnAccess, readerLanguageAccess, volumeAccess } from './access.js';
 
-function destination(book, column, tier) {
+function destination(book, column, tier, lang = DEFAULT_LANGUAGE) {
   return {
     run: book.run.id,
     edition: book.edition.id,
     column,
     tier,
+    lang,
   };
 }
 
+function intentLanguage(book, intent) {
+  return intent.lang ?? book.edition.languages?.[0] ?? DEFAULT_LANGUAGE;
+}
+
 export function chooseReading(book, history, intent) {
+  const lang = intentLanguage(book, intent);
   if (intent.kind === 'volume') {
     const access = volumeAccess(book);
     return {
-      route: access.ready ? destination(book, null, 'volume') : null,
+      route: access.ready ? destination(book, null, 'volume', lang) : null,
       reason: access.reason,
     };
   }
@@ -23,10 +30,10 @@ export function chooseReading(book, history, intent) {
       if (history.visited(book.edition.id, column.id)) {
         continue;
       }
-      const access = columnAccess(book, column.id);
+      const access = columnAccess(book, column.id, lang);
       if (access.tier) {
         return {
-          route: destination(book, column.id, access.tier),
+          route: destination(book, column.id, access.tier, access.lang),
           reason: access.reason,
         };
       }
@@ -42,16 +49,25 @@ export function chooseReading(book, history, intent) {
   const column = book.column(intent.column);
   if (intent.kind === 'pocket') {
     return {
-      route: destination(book, column.id, 'digest'),
+      route: destination(book, column.id, 'digest', lang),
       reason: 'The catalogue supplies a pocket digest',
+    };
+  }
+  // Language switch inside the open reader: resolve that language's own
+  // completeness, independent of the index exposure gate.
+  if (intent.kind === 'language') {
+    const access = readerLanguageAccess(book, column.id, lang);
+    return {
+      route: access.tier ? destination(book, column.id, access.tier, access.lang) : null,
+      reason: access.reason,
     };
   }
   if (intent.kind !== 'column') {
     throw new Error('Unknown reader operation');
   }
-  const access = columnAccess(book, column.id);
+  const access = columnAccess(book, column.id, lang);
   return {
-    route: access.tier ? destination(book, column.id, access.tier) : null,
+    route: access.tier ? destination(book, column.id, access.tier, access.lang) : null,
     reason: access.reason,
   };
 }
@@ -88,6 +104,7 @@ export class ReaderNavigation {
         return null;
       }
       if (content.edition !== route.edition || content.tier !== route.tier ||
+          (content.lang ?? DEFAULT_LANGUAGE) !== route.lang ||
           (route.column && content.sections[0]?.id !== route.column)) {
         throw new Error('Reading response does not match the request');
       }

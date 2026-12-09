@@ -1,8 +1,12 @@
 import { columnAccess, volumeAccess, accessCounts } from '../reading/access.js';
 import { chooseReading } from '../reading/navigation.js';
+import { languageLabel } from '../edition/languages.js';
 import { byId, el, button, setButton } from './elements.js';
 
 function stateLabel(column, access) {
+  if (access.languagePending) {
+    return languageLabel(access.lang) + ' arriving';
+  }
   if (column.visible) {
     return 'In window';
   }
@@ -22,14 +26,19 @@ export class ColumnIndex {
   constructor({ read, reveal }) {
     this.read = read;
     this.reveal = reveal;
+    this.language = 'en';
     this.index = byId('index');
     this.rows = new Map();
     this.next = byId('next');
     this.volume = byId('volume');
     this.reason = byId('volume-note');
     this.status = byId('status');
-    this.next.addEventListener('click', () => read({ kind: 'continue' }));
-    this.volume.addEventListener('click', () => read({ kind: 'volume' }));
+    this.next.addEventListener('click', () => read({ kind: 'continue', lang: this.language }));
+    this.volume.addEventListener('click', () => read({ kind: 'volume', lang: this.language }));
+  }
+
+  setLanguage(lang) {
+    this.language = lang;
   }
 
   build(book) {
@@ -42,16 +51,17 @@ export class ColumnIndex {
       const state = el('span');
       label.append(el('b', column.title), state);
       const open = button('Read column', () => {
-        const access = columnAccess(book, column.id);
+        const language = this.language;
+        const access = columnAccess(book, column.id, language);
         if (access.tier) {
-          this.read({ kind: 'column', column: column.id });
-        } else if (column.receipt) {
+          this.read({ kind: 'column', column: column.id, lang: access.lang });
+        } else if (access.reveal || column.receipt) {
           this.reveal(column.id);
         }
       });
       open.dataset.action = 'open';
       const pocket = button('Pocket digest', () => {
-        this.read({ kind: 'pocket', column: column.id });
+        this.read({ kind: 'pocket', column: column.id, lang: this.language });
       });
       pocket.dataset.action = 'pocket';
       row.append(label, open, pocket);
@@ -61,22 +71,25 @@ export class ColumnIndex {
   }
 
   render(book, history) {
-    const counts = accessCounts(book);
+    const counts = accessCounts(book, this.language);
     this.status.textContent = [
       book.phase,
       counts.arrived + '/' + counts.total + ' received',
       counts.full + ' ready',
       counts.digest + ' digest only',
-    ].join(' · ');
+      counts.arriving ? counts.arriving + ' language arriving' : null,
+    ].filter(Boolean).join(' · ');
     for (const column of book.columns.values()) {
       const row = this.rows.get(column.id);
-      const access = columnAccess(book, column.id);
+      const access = columnAccess(book, column.id, this.language);
       row.row.dataset.tier = access.tier ?? 'waiting';
+      row.row.dataset.lang = access.lang ?? this.language;
+      row.row.dataset.languagePending = access.languagePending ? 'true' : 'false';
       row.state.textContent = stateLabel(column, access);
       row.open.textContent = access.label;
-      setButton(row.open, Boolean(access.tier || column.receipt), access.reason);
+      setButton(row.open, Boolean(access.tier) || access.reveal === true, access.reason);
     }
-    const next = chooseReading(book, history, { kind: 'continue' });
+    const next = chooseReading(book, history, { kind: 'continue', lang: this.language });
     setButton(this.next, Boolean(next.route), next.reason);
     const volume = volumeAccess(book);
     setButton(this.volume, volume.ready, volume.reason);
@@ -100,12 +113,36 @@ export class ReadingWindow {
   }
 
   append(frame) {
+    if (frame.kind === 'paragraph') {
+      return this.appendParagraph(frame);
+    }
     const node = frame.article;
     if (frame.kind === 'column') {
       this.articles.set(frame.column, node);
     }
     this.root.append(node);
     return node;
+  }
+
+  // Paragraph frames arrive as one-<p> articles. Merge the paragraph node into
+  // the column's live article so exposure observation and scrolling keep
+  // working at column granularity.
+  appendParagraph(frame) {
+    let container = this.articles.get(frame.column);
+    if (!container || !container.isConnected) {
+      container = el('article');
+      container.dataset.kind = 'column';
+      container.dataset.column = frame.column;
+      this.articles.set(frame.column, container);
+      this.root.append(container);
+    }
+    const paragraph = frame.article.querySelector('p');
+    if (paragraph) {
+      container.append(paragraph);
+    } else {
+      container.append(frame.article);
+    }
+    return container;
   }
 
   reveal(id) {

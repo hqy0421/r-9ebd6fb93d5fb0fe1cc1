@@ -16,6 +16,9 @@ function sessionStorageOrNull() {
   }
 }
 
+const LANGUAGE_KEY = 'streamfirst.language.v1';
+const SUPPORTED_LANGUAGES = ['en', 'zh'];
+
 class DispatchDesk {
   constructor() {
     this.client = new DeskClient();
@@ -27,15 +30,21 @@ class DispatchDesk {
     this.reservation = null;
     this.sequence = 0;
     this.paint = null;
+    this.language = this.readLanguagePreference();
     this.editionPicker = byId('edition');
     this.profilePicker = byId('profile');
+    this.languagePicker = byId('language');
     this.receiveButton = byId('start');
     this.stopButton = byId('stop');
     this.index = new ColumnIndex({
       read: intent => this.open(intent).catch(failMessage),
       reveal: id => this.window.reveal(id),
     });
-    this.dialog = new ReaderDialog(() => this.navigation.close());
+    this.index.setLanguage(this.language);
+    this.dialog = new ReaderDialog({
+      onClose: () => this.navigation.close(),
+      onLanguage: lang => this.changeLanguage(lang),
+    });
     this.historyPanel = new HistoryPanel(this.history, () => this.forget());
     this.inspection = new InspectionPanel(() => this.schedule());
     this.controls = byId('controls');
@@ -46,6 +55,7 @@ class DispatchDesk {
     this.stopButton.addEventListener('click', () => this.stop());
     this.profilePicker.addEventListener('change', () => this.describe());
     this.editionPicker.addEventListener('change', () => this.describe());
+    this.languagePicker.addEventListener('change', () => this.changeLanguage(this.languagePicker.value));
     window.addEventListener('pagehide', event => {
       if (!event.persisted) {
         this.dispose();
@@ -53,18 +63,80 @@ class DispatchDesk {
     });
   }
 
+  readLanguagePreference() {
+    try {
+      const saved = sessionStorageOrNull()?.getItem(LANGUAGE_KEY);
+      if (SUPPORTED_LANGUAGES.includes(saved)) {
+        return saved;
+      }
+    } catch {
+      // Session storage may be unavailable; the default language still works.
+    }
+    return 'en';
+  }
+
+  persistLanguage(lang) {
+    try {
+      sessionStorageOrNull()?.setItem(LANGUAGE_KEY, lang);
+    } catch {
+      // Preferences are best-effort.
+    }
+  }
+
+  // Update the shared chosen language without triggering a reader reload.
+  applyLanguage(lang) {
+    this.language = SUPPORTED_LANGUAGES.includes(lang) ? lang : 'en';
+    if (this.languagePicker.value !== this.language) {
+      this.languagePicker.value = this.language;
+    }
+    this.index.setLanguage(this.language);
+    this.persistLanguage(this.language);
+  }
+
+  // Desk picker or reader switcher changed the language. If the reader is open
+  // on a column, re-resolve that destination through the reader's language
+  // decision (completeness, not the index exposure gate); a volume re-requests
+  // the collected edition in the new language.
+  changeLanguage(lang) {
+    const next = SUPPORTED_LANGUAGES.includes(lang) ? lang : 'en';
+    if (next === this.language) {
+      return;
+    }
+    this.applyLanguage(next);
+    if (this.dialog?.open && this.dialog.context) {
+      const context = this.dialog.context;
+      const intent = context.kind === 'volume'
+        ? { kind: 'volume', lang: next }
+        : { kind: 'language', column: context.column, lang: next };
+      this.open(intent).catch(failMessage);
+    }
+    this.schedule();
+  }
+
   async start() {
     this.catalog = await this.client.catalog();
     options(this.editionPicker, this.catalog.editions.map(edition => [edition.id, edition.title]));
-    options(this.profilePicker, this.catalog.profiles.map(profile => [profile.id, profile.label]));
+    const profiles = [
+      ...this.catalog.profiles.map(profile => [profile.id, profile.label]),
+      ...(this.catalog.languageProfiles ?? []).map(profile => [profile.id, profile.label]),
+    ];
+    options(this.profilePicker, profiles);
+    const languages = this.catalog.languages?.length
+      ? this.catalog.languages
+      : [{ id: 'en', label: 'English' }, { id: 'zh', label: '中文' }];
+    options(this.languagePicker, languages.map(language => [language.id, language.label]), this.language);
+    this.applyLanguage(this.languagePicker.value || this.language);
     this.describe();
     this.receiveButton.disabled = false;
   }
 
   describe() {
     const edition = this.catalog.editions.find(item => item.id === this.editionPicker.value);
-    const profile = this.catalog.profiles.find(item => item.id === this.profilePicker.value);
-    byId('profile-note').textContent = edition.description + ' ' + profile.note;
+    const profile = [
+      ...this.catalog.profiles,
+      ...(this.catalog.languageProfiles ?? []),
+    ].find(item => item.id === this.profilePicker.value);
+    byId('profile-note').textContent = `${edition.description} ${profile?.note ?? ''}`.trim();
   }
 
   stop() {
@@ -174,6 +246,13 @@ class DispatchDesk {
     }
     if (result.content) {
       session.trace.visit(result.route);
+      this.dialog.context = {
+        kind: result.route.tier === 'volume' ? 'volume' : 'column',
+        column: result.route.column ?? null,
+      };
+      if (result.route.lang) {
+        this.applyLanguage(result.route.lang);
+      }
       this.dialog.show(result.content);
     } else {
       byId('status').textContent = result.reason;
